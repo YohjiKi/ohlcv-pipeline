@@ -59,7 +59,7 @@ def analyze(coin, btc_ret30):
     a = atr(d)
     stop = gp_low - a
     target = hi - 0.382 * rng  # konservatif (sama dengan T2 briefing lama)
-    rr = (target - price) / (price - stop) if price > stop and target > price else 0.0
+    rr = (target - price) / (price - stop) if price >= gp_low and target > price else 0.0
     zone = "IN ZONE" if gp_low <= price <= gp_high else (
         "DI ATAS" if price > gp_high else "DI BAWAH")
     dist = 0.0 if zone == "IN ZONE" else (

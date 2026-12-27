@@ -39,12 +39,14 @@ def universe():
         print(f"daftar coin gagal diambil, pakai watchlist saja: {e}", file=sys.stderr)
         return list(COINS)
     t = sorted(t, key=lambda x: float(x["quoteVolume"]), reverse=True)
+    info = get("https://data-api.binance.vision/api/v3/exchangeInfo?permissions=SPOT")
+    live = {s["symbol"] for s in info["symbols"] if s["status"] == "TRADING"}
     out = list(COINS)
     for x in t:
         s = x["symbol"]
         base = s[:-4]
         if (s.endswith("USDT") and base.isascii() and base.isalnum() and base not in STABLE
-                and float(x["quoteVolume"]) > 0 and base not in out):
+                and s in live and float(x["quoteVolume"]) >= 1_000_000 and base not in out):
             out.append(base)
     return out[:max(MAX_COINS, len(COINS))]
 
