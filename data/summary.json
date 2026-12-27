@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798358824537,
+ "updated_ms": 1798362423759,
  "skipped": [],
  "coins": [
   {
@@ -544,40 +544,6 @@
     "trend": "TURUN",
     "rsi": 31.6,
     "weeks": 90
-   }
-  },
-  {
-   "coin": "NOT",
-   "price": 0.00029,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.00026868599999999997,
-   "gp_high": 0.000327318,
-   "stop": 0.000234611988293084,
-   "target": 0.00040968199999999997,
-   "rr": 2.2,
-   "rsi_1d": 59.6,
-   "rsi_4h": 53.0,
-   "atr_pct": 11.7,
-   "vol_ratio": 0.59,
-   "rs_btc_30d": 20.9,
-   "score": 4,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": false,
-    "4h>ema20": true,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": true
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798358400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 39.0,
-    "weeks": 136
    }
   },
   {
@@ -1669,40 +1635,6 @@
    }
   },
   {
-   "coin": "TOWNS",
-   "price": 0.000653,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 2.9,
-   "gp_low": 0.000575686,
-   "gp_high": 0.000634318,
-   "stop": 0.00047535274023859347,
-   "target": 0.000716682,
-   "rr": 0.4,
-   "rsi_1d": 46.3,
-   "rsi_4h": 52.3,
-   "atr_pct": 15.4,
-   "vol_ratio": 1.49,
-   "rs_btc_30d": -6.5,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": true,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798358400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 22.8,
-    "weeks": 72
-   }
-  },
-  {
    "coin": "IO",
    "price": 0.0709,
    "trend": "TURUN",
@@ -2485,40 +2417,6 @@
    }
   },
   {
-   "coin": "KAVA",
-   "price": 0.02787,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 19.9,
-   "gp_low": 0.021846900000000002,
-   "gp_high": 0.0232497,
-   "stop": 0.019824958715431308,
-   "target": 0.0252203,
-   "rr": 0.0,
-   "rsi_1d": 51.5,
-   "rsi_4h": 57.3,
-   "atr_pct": 7.3,
-   "vol_ratio": 0.54,
-   "rs_btc_30d": 30.5,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": true,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798358400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 33.1,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "MON",
    "price": 0.008932,
    "trend": "TURUN",
@@ -2893,40 +2791,6 @@
    }
   },
   {
-   "coin": "POL",
-   "price": 0.05642,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 2.2,
-   "gp_low": 0.05434498,
-   "gp_high": 0.05519674,
-   "stop": 0.05113125318441987,
-   "target": 0.05639326,
-   "rr": 0.0,
-   "rsi_1d": 32.5,
-   "rsi_4h": 46.9,
-   "atr_pct": 5.7,
-   "vol_ratio": 0.64,
-   "rs_btc_30d": -8.8,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798358400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 33.6,
-    "weeks": 119
-   }
-  },
-  {
    "coin": "DIA",
    "price": 0.1438,
    "trend": "NAIK",
@@ -3264,40 +3128,6 @@
     "trend": "TURUN",
     "rsi": 39.6,
     "weeks": 178
-   }
-  },
-  {
-   "coin": "BMT",
-   "price": 0.01519,
-   "trend": "NAIK",
-   "zone": "DI BAWAH",
-   "dist_pct": -22.3,
-   "gp_low": 0.019551979999999997,
-   "gp_high": 0.026367739999999997,
-   "stop": 0.017490890483400617,
-   "target": 0.03594226,
-   "rr": 0.0,
-   "rsi_1d": 53.1,
-   "rsi_4h": 45.4,
-   "atr_pct": 13.6,
-   "vol_ratio": 0.69,
-   "rs_btc_30d": 4.4,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798358400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 43.8,
-    "weeks": 92
    }
   },
   {
