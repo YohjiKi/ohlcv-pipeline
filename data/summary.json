@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798372808099,
+ "updated_ms": 1798373224439,
  "skipped": [],
  "coins": [
   {
@@ -2618,6 +2618,40 @@
     "trend": "CAMPUR",
     "rsi": 50.4,
     "weeks": 64
+   }
+  },
+  {
+   "coin": "ALLO",
+   "price": 0.1815,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 38.3,
+   "gp_low": 0.11222479999999999,
+   "gp_high": 0.13124239999999998,
+   "stop": 0.09394642052502196,
+   "target": 0.15795759999999998,
+   "rr": 0.0,
+   "rsi_1d": 58.6,
+   "rsi_4h": 57.3,
+   "atr_pct": 10.1,
+   "vol_ratio": 0.19,
+   "rs_btc_30d": 61.0,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": false,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798372800000,
+   "w1": {
+    "trend": "NAIK",
+    "rsi": 48.7,
+    "weeks": 58
    }
   },
   {

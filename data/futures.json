@@ -1,45 +1,45 @@
 {
- "updated_ms": 1798372866908,
+ "updated_ms": 1798373278226,
  "coins": {
   "INJ": {
-   "funding_pct": 0.008967,
+   "funding_pct": 0.008779,
    "oi_7d_pct": -5.920189590297853,
-   "price_7d_pct": 5.64729867482161,
+   "price_7d_pct": 5.70846075433229,
    "ls_ratio": 0.8832,
    "taker_buy_sell_7d": 0.9280547429714512
   },
   "UNI": {
-   "funding_pct": 0.006777,
+   "funding_pct": 0.006723000000000001,
    "oi_7d_pct": -11.28943947790959,
-   "price_7d_pct": 5.530371713508608,
+   "price_7d_pct": 5.575702629193113,
    "ls_ratio": 1.4631,
    "taker_buy_sell_7d": 0.996639407272454
   },
   "AAVE": {
-   "funding_pct": -0.001804,
+   "funding_pct": -0.001997,
    "oi_7d_pct": -1.0233799167946311,
-   "price_7d_pct": 1.1015782226459159,
+   "price_7d_pct": 1.122762419235257,
    "ls_ratio": 1.3491,
    "taker_buy_sell_7d": 0.9526373695485895
   },
   "API3": {
-   "funding_pct": -0.00114,
+   "funding_pct": 9.5e-05,
    "oi_7d_pct": 4.896790242891269,
    "price_7d_pct": 2.8413028413028396,
    "ls_ratio": 1.4266,
    "taker_buy_sell_7d": 0.9754385431422122
   },
   "RUNE": {
-   "funding_pct": -0.178089,
+   "funding_pct": -0.17916500000000002,
    "oi_7d_pct": 1.1805293313282617,
-   "price_7d_pct": 6.71755725190839,
+   "price_7d_pct": 6.739367502726279,
    "ls_ratio": 1.482,
    "taker_buy_sell_7d": 0.9273923688639524
   },
   "ENA": {
-   "funding_pct": 0.004999,
+   "funding_pct": 0.004699,
    "oi_7d_pct": -8.404222297360342,
-   "price_7d_pct": 3.8111217641418893,
+   "price_7d_pct": 3.986896772131665,
    "ls_ratio": 1.4242,
    "taker_buy_sell_7d": 0.9499847824914469
   },
@@ -51,191 +51,191 @@
    "taker_buy_sell_7d": 0.9618339966357596
   },
   "ZKC": {
-   "funding_pct": -0.03576,
+   "funding_pct": -0.035223,
    "oi_7d_pct": 28.49120815530146,
-   "price_7d_pct": 9.448356807511749,
+   "price_7d_pct": 9.272300469483575,
    "ls_ratio": 1.1786,
    "taker_buy_sell_7d": 0.9912408912452957
   },
   "VANA": {
    "funding_pct": 0.005,
    "oi_7d_pct": 0.0673364423978029,
-   "price_7d_pct": 6.083209017072777,
+   "price_7d_pct": 6.166086524117365,
    "ls_ratio": 0.6703,
    "taker_buy_sell_7d": 0.9586815547148381
   },
   "BEAMX": {
-   "funding_pct": 0.017334,
+   "funding_pct": 0.019034,
    "oi_7d_pct": -0.09727278702372777,
-   "price_7d_pct": -2.7111872146118765,
+   "price_7d_pct": -2.73972602739726,
    "ls_ratio": 0.4106,
    "taker_buy_sell_7d": 1.0306175622240021
   },
   "HYPER": {
    "funding_pct": 0.005,
    "oi_7d_pct": 1.8058514813774407,
-   "price_7d_pct": 6.035889070146827,
+   "price_7d_pct": 5.840130505709618,
    "ls_ratio": 1.942,
    "taker_buy_sell_7d": 1.0099081559478194
   },
   "PIXEL": {
-   "funding_pct": -0.340966,
+   "funding_pct": -0.336563,
    "oi_7d_pct": 70.12085904560988,
-   "price_7d_pct": 17.83876500857633,
+   "price_7d_pct": 18.996569468267598,
    "ls_ratio": 2.1017,
    "taker_buy_sell_7d": 0.9590026151523277
   },
   "ZEC": {
    "funding_pct": 0.01,
    "oi_7d_pct": 15.29912700557594,
-   "price_7d_pct": 21.176664469347408,
+   "price_7d_pct": 21.06280337987656,
    "ls_ratio": 0.7271,
    "taker_buy_sell_7d": 1.0019450650214845
   },
   "EUL": {
-   "funding_pct": -0.008948000000000001,
+   "funding_pct": -0.011149000000000001,
    "oi_7d_pct": -8.106167165545441,
-   "price_7d_pct": 2.7297807463336765,
+   "price_7d_pct": 2.802381298097867,
    "ls_ratio": 0.5432,
    "taker_buy_sell_7d": 0.8983251895756746
   },
   "ERA": {
-   "funding_pct": -0.012901000000000001,
+   "funding_pct": -0.011248,
    "oi_7d_pct": -12.657484211280579,
-   "price_7d_pct": 3.319768687085012,
+   "price_7d_pct": 3.5125294495609305,
    "ls_ratio": 1.0446,
    "taker_buy_sell_7d": 0.9525511410963223
   },
   "SUI": {
-   "funding_pct": -0.005013999999999999,
+   "funding_pct": -0.004111,
    "oi_7d_pct": 3.7184300141895443,
-   "price_7d_pct": -1.3506582321764382,
+   "price_7d_pct": -1.5387245683022743,
    "ls_ratio": 1.7816,
    "taker_buy_sell_7d": 0.9737963657394824
   },
   "SOL": {
-   "funding_pct": 0.001433,
+   "funding_pct": 0.0014780000000000001,
    "oi_7d_pct": 5.77725356310459,
-   "price_7d_pct": 1.849983181971071,
+   "price_7d_pct": 1.7322569794820053,
    "ls_ratio": 2.7951,
    "taker_buy_sell_7d": 0.9769899841716713
   },
   "HBAR": {
-   "funding_pct": 0.0066240000000000005,
+   "funding_pct": 0.006501,
    "oi_7d_pct": -3.3895331285613284,
-   "price_7d_pct": -0.5932203389830359,
+   "price_7d_pct": -0.6144067796610142,
    "ls_ratio": 1.0149,
    "taker_buy_sell_7d": 0.9490281653761541
   },
   "ORCA": {
-   "funding_pct": -0.010254000000000001,
+   "funding_pct": -0.010429,
    "oi_7d_pct": 56.290226831343745,
-   "price_7d_pct": 4.052684903748727,
+   "price_7d_pct": 3.8500506585612992,
    "ls_ratio": 1.0777,
    "taker_buy_sell_7d": 0.9880011344515545
   },
   "XAI": {
-   "funding_pct": -0.03343,
+   "funding_pct": -0.029982,
    "oi_7d_pct": 31.790665565611988,
-   "price_7d_pct": 5.550351288056188,
+   "price_7d_pct": 6.744730679156907,
    "ls_ratio": 2.1338,
    "taker_buy_sell_7d": 0.9585197968512665
   },
   "AIGENSYN": {
-   "funding_pct": -0.020413,
+   "funding_pct": -0.023179,
    "oi_7d_pct": 41.80588520332815,
-   "price_7d_pct": 20.270270270270284,
+   "price_7d_pct": 20.366795366795376,
    "ls_ratio": 1.2563,
    "taker_buy_sell_7d": 0.9383019821359073
   },
   "DYM": {
-   "funding_pct": -0.254194,
+   "funding_pct": -0.257025,
    "oi_7d_pct": 101.67126964991233,
-   "price_7d_pct": 12.858958068614989,
+   "price_7d_pct": 11.944091486658204,
    "ls_ratio": 1.4765,
    "taker_buy_sell_7d": 0.9914056469343132
   },
   "BNB": {
-   "funding_pct": 0.00619,
+   "funding_pct": 0.0061660000000000005,
    "oi_7d_pct": -1.6022263939133197,
-   "price_7d_pct": 4.31402945410253,
+   "price_7d_pct": 4.223231092902213,
    "ls_ratio": 2.3546,
    "taker_buy_sell_7d": 0.9957891019519731
   },
   "TRUMP": {
-   "funding_pct": -0.001825,
+   "funding_pct": -0.0012490000000000001,
    "oi_7d_pct": 6.61923118087322,
-   "price_7d_pct": 1.6068559185859588,
+   "price_7d_pct": 1.7407605784681257,
    "ls_ratio": 1.2743,
    "taker_buy_sell_7d": 0.915154981938435
   },
   "TRX": {
    "funding_pct": 0.01,
    "oi_7d_pct": 1.2043645764737265,
-   "price_7d_pct": 2.636467562160627,
+   "price_7d_pct": 2.6579022577879474,
    "ls_ratio": 1.5119,
    "taker_buy_sell_7d": 0.9950775251734945
   },
   "LINK": {
-   "funding_pct": 0.007152,
+   "funding_pct": 0.007038,
    "oi_7d_pct": -9.704457888362883,
-   "price_7d_pct": 0.40722830236701313,
+   "price_7d_pct": 0.279969457877316,
    "ls_ratio": 1.7724,
    "taker_buy_sell_7d": 0.9570430101225357
   },
   "DASH": {
    "funding_pct": 0.01,
    "oi_7d_pct": 2.6206869461280036,
-   "price_7d_pct": 4.211253020365913,
+   "price_7d_pct": 4.176734552985861,
    "ls_ratio": 1.4319,
    "taker_buy_sell_7d": 0.9480160266981916
   },
   "XRP": {
-   "funding_pct": 0.002292,
+   "funding_pct": 0.002342,
    "oi_7d_pct": 4.03895664607492,
-   "price_7d_pct": 3.9208124437588365,
+   "price_7d_pct": 3.830826584393865,
    "ls_ratio": 2.1496,
    "taker_buy_sell_7d": 1.0010969989205587
   },
   "ETH": {
-   "funding_pct": 0.009475,
+   "funding_pct": 0.009499,
    "oi_7d_pct": -4.3784498782694525,
-   "price_7d_pct": 3.7319729480639108,
+   "price_7d_pct": 3.6469488687254303,
    "ls_ratio": 1.4704,
    "taker_buy_sell_7d": 0.9837508535344485
   },
   "RENDER": {
-   "funding_pct": 0.002951,
+   "funding_pct": 0.004215,
    "oi_7d_pct": -7.115652445556164,
-   "price_7d_pct": -2.7488151658767723,
+   "price_7d_pct": -2.6540284360189625,
    "ls_ratio": 1.0995,
    "taker_buy_sell_7d": 0.9507875039757759
   },
   "ATOM": {
-   "funding_pct": 0.001833,
+   "funding_pct": 0.002484,
    "oi_7d_pct": 1.086816800673862,
-   "price_7d_pct": 0.32017075773744796,
+   "price_7d_pct": 0.5336179295624133,
    "ls_ratio": 1.1281,
    "taker_buy_sell_7d": 0.9371546294384876
   },
   "AVAX": {
-   "funding_pct": 0.008539,
+   "funding_pct": 0.008394,
    "oi_7d_pct": 5.691412678911201,
-   "price_7d_pct": -3.229044671239756,
+   "price_7d_pct": -3.2457754726451404,
    "ls_ratio": 1.3397,
    "taker_buy_sell_7d": 0.9603833545650229
   },
   "OP": {
-   "funding_pct": 0.01,
+   "funding_pct": 0.009487,
    "oi_7d_pct": -5.6747586791793925,
-   "price_7d_pct": 6.6476892163429335,
+   "price_7d_pct": 6.781647689216319,
    "ls_ratio": 1.1988,
    "taker_buy_sell_7d": 0.9337682844797194
   },
   "BTC": {
-   "funding_pct": 0.00041400000000000003,
+   "funding_pct": 0.00037,
    "oi_7d_pct": 2.3153258741545057,
-   "price_7d_pct": 7.668096418869275,
+   "price_7d_pct": 7.514062341791905,
    "ls_ratio": 1.3918,
    "taker_buy_sell_7d": 1.0033444007666155
   },
@@ -247,14 +247,14 @@
    "taker_buy_sell_7d": 0.9193049949792094
   },
   "TAO": {
-   "funding_pct": -0.004796,
+   "funding_pct": -0.005057,
    "oi_7d_pct": 12.186484603735682,
-   "price_7d_pct": 9.47293867673964,
+   "price_7d_pct": 9.514253674083694,
    "ls_ratio": 1.3175,
    "taker_buy_sell_7d": 0.9866826616913412
   },
   "ONDO": {
-   "funding_pct": -0.003605,
+   "funding_pct": -0.003321,
    "oi_7d_pct": 106.80107433537316,
    "price_7d_pct": -17.84762919552477,
    "ls_ratio": 1.1697,
@@ -263,14 +263,14 @@
   "PENGU": {
    "funding_pct": 0.005,
    "oi_7d_pct": 0.48957020242277327,
-   "price_7d_pct": -0.6969696969696959,
+   "price_7d_pct": -0.48484848484848797,
    "ls_ratio": 0.7646,
    "taker_buy_sell_7d": 0.9345106285019278
   },
   "NEAR": {
-   "funding_pct": -0.000101,
+   "funding_pct": -0.0007819999999999999,
    "oi_7d_pct": -2.2416117145186876,
-   "price_7d_pct": -3.8809831824062058,
+   "price_7d_pct": -3.751617076325997,
    "ls_ratio": 1.1848,
    "taker_buy_sell_7d": 0.9550134307033409
   }
