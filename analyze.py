@@ -49,6 +49,18 @@ def leg(rows):
     # high lebih dulu: tren turun. Ukur pullback dari rally SETELAH low
     return "TURUN", w[il]["low"], max(r["high"] for r in w[il:])
 
+def weekly(coin, meta_failed):
+    """Tren besar dari 1W. Hanya informasi, tidak mengubah skor."""
+    if f"{coin}:1w" in meta_failed or not os.path.exists(f"data/1w/{coin}.csv"):
+        return {"trend": "N/A", "rsi": None, "weeks": 0}
+    c = [r["close"] for r in load("1w", coin)]
+    r = round(rsi(c), 1) if len(c) > 15 else None
+    if len(c) < 50:
+        return {"trend": "DATA PENDEK", "rsi": r, "weeks": len(c)}
+    e20, e50 = ema(c, 20)[-1], ema(c, 50)[-1]
+    t = "NAIK" if c[-1] > e20 > e50 else "TURUN" if c[-1] < e20 < e50 else "CAMPUR"
+    return {"trend": t, "rsi": r, "weeks": len(c)}
+
 def analyze(coin, btc_ret30):
     d, h = load("1d", coin), load("4h", coin)
     c, c4 = [r["close"] for r in d], [r["close"] for r in h]
@@ -96,11 +108,13 @@ def main():
     rows, skipped = [], []
     for coin in meta.get("coins", COINS):
         # jangan pakai file lama untuk koin yang gagal diunduh
-        if any(f.startswith(coin + ":") for f in meta["failed"]):
+        if any(f in meta["failed"] for f in (coin + ":1d", coin + ":4h")):
             skipped.append(coin)
             continue
         try:
-            rows.append(analyze(coin, btc_ret30))
+            row = analyze(coin, btc_ret30)
+            row["w1"] = weekly(coin, meta["failed"])
+            rows.append(row)
         except Exception as e:
             skipped.append(f"{coin} ({e})")
     rows.sort(key=lambda r: (not r["layak"], -r["score"], abs(r["dist_pct"])))
@@ -110,14 +124,14 @@ def main():
            f"Setup layak: {', '.join(r['coin'] for r in rows if r['layak']) or 'tidak ada'}",
            f"Dianalisis: {len(rows)} coin | Dilewati: {len(skipped)} (rincian di summary.json)",
            f"Watchlist dilewati: {', '.join(c for c in COINS if any(s.split()[0] == c for s in skipped)) or '-'}", "",
-           "| Coin | Harga | Leg | Zona (jarak) | Entry | SL | Target | R/R | RSI 1D/4H | Vol | RS BTC 30h | Skor | Layak |",
-           "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+           "| Coin | Harga | Leg | Zona (jarak) | Entry | SL | Target | R/R | RSI 1D/4H | Vol | RS BTC 30h | Skor | Layak | Tren 1W | RSI 1W | Minggu |",
+           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     shown = [r for i, r in enumerate(rows) if i < TOP or r['layak'] or r['coin'] in COINS]
     for r in shown:
         out.append(f"| {r['coin']} | {fmt(r['price'])} | {r['trend']} | {r['zone']} ({r['dist_pct']:+}%) | "
                    f"{fmt(r['gp_low'])}–{fmt(r['gp_high'])} | {fmt(r['stop'])} | {fmt(r['target'])} | {r['rr']} | "
                    f"{r['rsi_1d']}/{r['rsi_4h']} | {r['vol_ratio']}x | {r['rs_btc_30d']:+}% | {r['score']}/7 | "
-                   f"{'YA' if r['layak'] else '-'} |")
+                   f"{'YA' if r['layak'] else '-'} | {r['w1']['trend']} | {r['w1']['rsi'] or '-'} | {r['w1']['weeks']} |")
     open("data/summary.md", "w").write("\n".join(out) + "\n")
     json.dump({"updated_ms": meta["updated_ms"], "skipped": skipped, "coins": rows},
               open("data/summary.json", "w"), indent=1)

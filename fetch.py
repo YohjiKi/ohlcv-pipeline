@@ -1,12 +1,13 @@
-"""Unduh OHLCV 1d & 4h (hanya candle yang sudah tutup). Tanpa API key, stdlib saja."""
+"""Unduh OHLCV 1w, 1d & 4h (hanya candle yang sudah tutup). Tanpa API key, stdlib saja."""
 import csv, json, os, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 COINS = "BTC ETH SOL XRP LINK SUI AVAX NEAR INJ RENDER TAO VIRTUAL ENA ONDO OP UNI ATOM PENGU".split()
 MAX_COINS = int(os.environ.get("MAX_COINS", "500"))
 STABLE = set("USDC FDUSD TUSD USDP DAI BUSD USDE USD1 PYUSD RLUSD XUSD BFUSD EUR EURI GBP TRY BRL AEUR PAXG WBTC WBETH BNSOL".split())
-MS = {"1d": 86_400_000, "4h": 14_400_000}
-LIMIT = {"1d": 400, "4h": 600}
+MS = {"1w": 604_800_000, "1d": 86_400_000, "4h": 14_400_000}
+LIMIT = {"1w": 201, "1d": 1000, "4h": 600}  # candle terakhir belum tutup, dibuang
+MIN_ROWS = {"1w": 1, "1d": 60, "4h": 60}  # coin baru boleh punya sejarah mingguan pendek
 
 def get(url):
     for attempt in range(3):
@@ -24,7 +25,7 @@ def binance(coin, tf):  # spot, endpoint data publik
     return [[int(k[0]), *map(float, k[1:5]), float(k[7])] for k in d]
 
 def okx(coin, tf):  # perpetual swap, maks 300 candle per permintaan
-    bar = {"1d": "1Dutc", "4h": "4H"}[tf]
+    bar = {"1w": "1Wutc", "1d": "1Dutc", "4h": "4H"}[tf]
     d = get(f"https://www.okx.com/api/v5/market/candles?instId={coin}-USDT-SWAP&bar={bar}&limit=300")["data"]
     return sorted([int(k[0]), *map(float, k[1:5]), float(k[7])] for k in d)
 
@@ -55,7 +56,7 @@ def one(job):
     for name, fn in (("binance_spot", binance), ("okx_swap", okx)):
         try:
             rows = closed(fn(coin, tf), tf, now)
-            if len(rows) < 60 or rows[-1][0] + 2 * MS[tf] < now:
+            if len(rows) < MIN_ROWS[tf] or rows[-1][0] + 2 * MS[tf] < now:
                 raise ValueError("data kurang atau basi")
             break
         except Exception as e:
