@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798345614128,
+ "updated_ms": 1798348024382,
  "skipped": [],
  "coins": [
   {
@@ -10,7 +10,7 @@
    "dist_pct": 0.0,
    "gp_low": 4.201263999999999,
    "gp_high": 5.6420319999999995,
-   "stop": 3.8899316929498853,
+   "stop": 3.889931692949821,
    "target": 7.6659679999999994,
    "rr": 5.1,
    "rsi_1d": 54.6,
@@ -29,7 +29,12 @@
     "rr>=2": true
    },
    "layak": true,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 44.1,
+    "weeks": 200
+   }
   },
   {
    "coin": "AAVE",
@@ -39,7 +44,7 @@
    "dist_pct": 0.0,
    "gp_low": 87.375,
    "gp_high": 108.795,
-   "stop": 81.15377322250053,
+   "stop": 81.15377322249951,
    "target": 138.885,
    "rr": 3.3,
    "rsi_1d": 51.7,
@@ -58,7 +63,12 @@
     "rr>=2": true
    },
    "layak": true,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 42.6,
+    "weeks": 200
+   }
   },
   {
    "coin": "API3",
@@ -68,7 +78,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.146727,
    "gp_high": 0.160251,
-   "stop": 0.13577011873937395,
+   "stop": 0.13577011873936848,
    "target": 0.179249,
    "rr": 1.5,
    "rsi_1d": 46.0,
@@ -87,7 +97,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "ZKC",
@@ -97,7 +112,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.0182318,
    "gp_high": 0.0205334,
-   "stop": 0.016115482602239314,
+   "stop": 0.016115482602237375,
    "target": 0.0237666,
    "rr": 2.3,
    "rsi_1d": 48.5,
@@ -116,7 +131,12 @@
     "rr>=2": true
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 23.4,
+    "weeks": 66
+   }
   },
   {
    "coin": "PSG",
@@ -126,7 +146,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.250042,
    "gp_high": 0.26734600000000003,
-   "stop": 0.2263443181895217,
+   "stop": 0.22634431818952036,
    "target": 0.291654,
    "rr": 0.7,
    "rsi_1d": 56.5,
@@ -145,7 +165,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 23.6,
+    "weeks": 200
+   }
   },
   {
    "coin": "GUN",
@@ -155,7 +180,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.001050802,
    "gp_high": 0.001125226,
-   "stop": 0.0009498775265951513,
+   "stop": 0.0009498775265950663,
    "target": 0.001229774,
    "rr": 0.8,
    "rsi_1d": 40.1,
@@ -174,7 +199,46 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.6,
+    "weeks": 90
+   }
+  },
+  {
+   "coin": "STRAX",
+   "price": 0.00576,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0053704,
+   "gp_high": 0.0059752,
+   "stop": 0.004749412609262562,
+   "target": 0.006824800000000001,
+   "rr": 1.1,
+   "rsi_1d": 39.9,
+   "rsi_4h": 52.3,
+   "atr_pct": 10.8,
+   "vol_ratio": 1.33,
+   "rs_btc_30d": -7.4,
+   "score": 5,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": true,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 28.0,
+    "weeks": 200
+   }
   },
   {
    "coin": "HYPER",
@@ -184,7 +248,7 @@
    "dist_pct": 5.4,
    "gp_low": 0.0293268,
    "gp_high": 0.0303684,
-   "stop": 0.027167942934027217,
+   "stop": 0.02716794293402591,
    "target": 0.0318316,
    "rr": 0.0,
    "rsi_1d": 42.9,
@@ -203,7 +267,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 27.3,
+    "weeks": 87
+   }
   },
   {
    "coin": "BAR",
@@ -213,7 +282,7 @@
    "dist_pct": 8.9,
    "gp_low": 0.143914,
    "gp_high": 0.152482,
-   "stop": 0.12867731227983675,
+   "stop": 0.12867731227983542,
    "target": 0.164518,
    "rr": 0.0,
    "rsi_1d": 44.5,
@@ -232,7 +301,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 22.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "PIXEL",
@@ -242,7 +316,7 @@
    "dist_pct": 13.3,
    "gp_low": 0.0021883600000000003,
    "gp_high": 0.00231268,
-   "stop": 0.0019840599431425665,
+   "stop": 0.0019840599431424012,
    "target": 0.00248732,
    "rr": 0.0,
    "rsi_1d": 48.2,
@@ -261,7 +335,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 30.9,
+    "weeks": 148
+   }
   },
   {
    "coin": "ANIME",
@@ -271,7 +350,7 @@
    "dist_pct": 14.8,
    "gp_low": 0.00176542,
    "gp_high": 0.00185446,
-   "stop": 0.0016289443271870685,
+   "stop": 0.0016289443271869705,
    "target": 0.00197954,
    "rr": 0.0,
    "rsi_1d": 50.3,
@@ -290,7 +369,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 30.6,
+    "weeks": 100
+   }
   },
   {
    "coin": "INJ",
@@ -300,7 +384,7 @@
    "dist_pct": 0.0,
    "gp_low": 5.125439999999999,
    "gp_high": 6.04272,
-   "stop": 4.730926089775107,
+   "stop": 4.730926089775057,
    "target": 7.33128,
    "rr": 5.3,
    "rsi_1d": 47.0,
@@ -319,7 +403,12 @@
     "rr>=2": true
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 41.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "ENA",
@@ -329,7 +418,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.1179858,
    "gp_high": 0.1557354,
-   "stop": 0.10651132247815719,
+   "stop": 0.10651132247815616,
    "target": 0.2087646,
    "rr": 3.7,
    "rsi_1d": 61.0,
@@ -348,7 +437,12 @@
     "rr>=2": true
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 46.8,
+    "weeks": 142
+   }
   },
   {
    "coin": "ZEC",
@@ -358,7 +452,7 @@
    "dist_pct": 0.0,
    "gp_low": 652.6435799999999,
    "gp_high": 876.07854,
-   "stop": 566.9707041299404,
+   "stop": 566.9707041299336,
    "target": 1189.95146,
    "rr": 1.6,
    "rsi_1d": 53.9,
@@ -377,7 +471,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 43.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "STRK",
@@ -387,7 +486,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.04449661999999999,
    "gp_high": 0.06202405999999999,
-   "stop": 0.03641828027413262,
+   "stop": 0.03641828027412863,
    "target": 0.08664594,
    "rr": 1.0,
    "rsi_1d": 62.1,
@@ -406,7 +505,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 52.5,
+    "weeks": 148
+   }
   },
   {
    "coin": "ERA",
@@ -416,7 +520,7 @@
    "dist_pct": 2.7,
    "gp_low": 0.04295,
    "gp_high": 0.047150000000000004,
-   "stop": 0.037911312554867016,
+   "stop": 0.037911312554864886,
    "target": 0.05305,
    "rr": 0.4,
    "rsi_1d": 42.8,
@@ -435,7 +539,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.5,
+    "weeks": 75
+   }
   },
   {
    "coin": "ORCA",
@@ -445,7 +554,7 @@
    "dist_pct": 4.0,
    "gp_low": 0.954788,
    "gp_high": 0.995444,
-   "stop": 0.8815638219926181,
+   "stop": 0.8815638219926384,
    "target": 1.052556,
    "rr": 0.1,
    "rsi_1d": 53.8,
@@ -464,7 +573,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 40.2,
+    "weeks": 107
+   }
   },
   {
    "coin": "BEAMX",
@@ -474,7 +588,7 @@
    "dist_pct": 4.8,
    "gp_low": 0.0023165240000000004,
    "gp_high": 0.003184412,
-   "stop": 0.002063475818738197,
+   "stop": 0.0020634758187381705,
    "target": 0.004403588,
    "rr": 0.8,
    "rsi_1d": 45.1,
@@ -493,7 +607,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 56.3,
+    "weeks": 162
+   }
   },
   {
    "coin": "TRX",
@@ -503,7 +622,7 @@
    "dist_pct": 7.5,
    "gp_low": 0.2610476,
    "gp_high": 0.26665880000000003,
-   "stop": 0.2565532957018699,
+   "stop": 0.2565532957018694,
    "target": 0.2745412,
    "rr": 0.0,
    "rsi_1d": 53.0,
@@ -522,7 +641,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.3,
+    "weeks": 200
+   }
   },
   {
    "coin": "ID",
@@ -532,7 +656,7 @@
    "dist_pct": 8.6,
    "gp_low": 0.0172466,
    "gp_high": 0.0192458,
-   "stop": 0.01558210981725546,
+   "stop": 0.015582109817254903,
    "target": 0.0220542,
    "rr": 0.2,
    "rsi_1d": 56.4,
@@ -551,7 +675,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.9,
+    "weeks": 196
+   }
   },
   {
    "coin": "SAHARA",
@@ -561,7 +690,7 @@
    "dist_pct": 12.8,
    "gp_low": 0.00352232,
    "gp_high": 0.00383816,
-   "stop": 0.003124330989294899,
+   "stop": 0.0031243309892957745,
    "target": 0.00428184,
    "rr": 0.0,
    "rsi_1d": 49.9,
@@ -580,7 +709,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 28.8,
+    "weeks": 78
+   }
   },
   {
    "coin": "SUPER",
@@ -590,7 +724,7 @@
    "dist_pct": -18.6,
    "gp_low": 0.12339879999999998,
    "gp_high": 0.1577044,
-   "stop": 0.11493788234555156,
+   "stop": 0.11493788234555162,
    "target": 0.20589559999999998,
    "rr": 0.0,
    "rsi_1d": 51.6,
@@ -609,7 +743,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "CFG",
@@ -638,7 +777,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 37.8,
+    "weeks": 40
+   }
   },
   {
    "coin": "AT",
@@ -667,7 +811,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 30.4,
+    "weeks": 56
+   }
   },
   {
    "coin": "KAVA",
@@ -677,7 +826,7 @@
    "dist_pct": 20.3,
    "gp_low": 0.021846900000000002,
    "gp_high": 0.0232497,
-   "stop": 0.01982495871543276,
+   "stop": 0.019824958715431308,
    "target": 0.0252203,
    "rr": 0.0,
    "rsi_1d": 51.5,
@@ -696,7 +845,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.1,
+    "weeks": 200
+   }
   },
   {
    "coin": "U",
@@ -725,7 +879,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 52.8,
+    "weeks": 49
+   }
   },
   {
    "coin": "ADA",
@@ -735,7 +894,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.1199444,
    "gp_high": 0.1274372,
-   "stop": 0.11085266793024133,
+   "stop": 0.11085266793023905,
    "target": 0.1379628,
    "rr": 0.7,
    "rsi_1d": 43.3,
@@ -754,7 +913,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "PUMP",
@@ -764,7 +928,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.00236117,
    "gp_high": 0.00331121,
-   "stop": 0.0021047715574011388,
+   "stop": 0.0021047715574011015,
    "target": 0.00464579,
    "rr": 1.5,
    "rsi_1d": 62.1,
@@ -783,7 +947,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 46.0,
+    "weeks": 67
+   }
   },
   {
    "coin": "XPL",
@@ -793,7 +962,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.02332376,
    "gp_high": 0.024472880000000002,
-   "stop": 0.02036681863629193,
+   "stop": 0.020366818636288295,
    "target": 0.02608712,
    "rr": 0.5,
    "rsi_1d": 35.3,
@@ -812,7 +981,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 25.5,
+    "weeks": 65
+   }
   },
   {
    "coin": "NOT",
@@ -822,7 +996,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.00026868599999999997,
    "gp_high": 0.000327318,
-   "stop": 0.0002346119882930881,
+   "stop": 0.000234611988293084,
    "target": 0.00040968199999999997,
    "rr": 2.0,
    "rsi_1d": 59.6,
@@ -841,7 +1015,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.0,
+    "weeks": 136
+   }
   },
   {
    "coin": "SKY",
@@ -851,7 +1030,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.0406512,
    "gp_high": 0.04414560000000001,
-   "stop": 0.03671812466394333,
+   "stop": 0.03671812466394336,
    "target": 0.0490544,
    "rr": 0.7,
    "rsi_1d": 46.9,
@@ -870,7 +1049,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.0,
+    "weeks": 66
+   }
   },
   {
    "coin": "VANA",
@@ -880,7 +1064,7 @@
    "dist_pct": 0.2,
    "gp_low": 0.563546,
    "gp_high": 0.620498,
-   "stop": 0.49537429104080233,
+   "stop": 0.4953742910407899,
    "target": 0.700502,
    "rr": 0.6,
    "rsi_1d": 51.3,
@@ -899,7 +1083,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.4,
+    "weeks": 105
+   }
   },
   {
    "coin": "AIGENSYN",
@@ -928,7 +1117,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 28.5,
+    "weeks": 32
+   }
   },
   {
    "coin": "XAUT",
@@ -957,7 +1151,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 35.9,
+    "weeks": 39
+   }
   },
   {
    "coin": "DYM",
@@ -967,7 +1166,7 @@
    "dist_pct": 3.1,
    "gp_low": 0.007922499999999999,
    "gp_high": 0.0085525,
-   "stop": 0.0069064077227714545,
+   "stop": 0.006906407722769194,
    "target": 0.0094375,
    "rr": 0.3,
    "rsi_1d": 49.7,
@@ -986,7 +1185,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.0,
+    "weeks": 150
+   }
   },
   {
    "coin": "FOGO",
@@ -1015,7 +1219,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 19.5,
+    "weeks": 49
+   }
   },
   {
    "coin": "CRV",
@@ -1025,7 +1234,7 @@
    "dist_pct": 3.9,
    "gp_low": 0.12434980000000001,
    "gp_high": 0.13286740000000002,
-   "stop": 0.1140991468845544,
+   "stop": 0.11409914688455206,
    "target": 0.1448326,
    "rr": 0.3,
    "rsi_1d": 44.9,
@@ -1044,7 +1253,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.8,
+    "weeks": 200
+   }
   },
   {
    "coin": "TOWNS",
@@ -1054,7 +1268,7 @@
    "dist_pct": 4.0,
    "gp_low": 0.000575686,
    "gp_high": 0.000634318,
-   "stop": 0.0004753527402387057,
+   "stop": 0.00047535274023859347,
    "target": 0.000716682,
    "rr": 0.3,
    "rsi_1d": 46.3,
@@ -1073,7 +1287,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 22.8,
+    "weeks": 72
+   }
   },
   {
    "coin": "BNB",
@@ -1083,7 +1302,7 @@
    "dist_pct": 4.5,
    "gp_low": 426.05484,
    "gp_high": 447.56892,
-   "stop": 404.0211141784134,
+   "stop": 404.0211141784111,
    "target": 477.79108,
    "rr": 0.2,
    "rsi_1d": 46.4,
@@ -1102,7 +1321,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 29.5,
+    "weeks": 200
+   }
   },
   {
    "coin": "T",
@@ -1112,7 +1336,7 @@
    "dist_pct": 5.8,
    "gp_low": 0.00302886,
    "gp_high": 0.00327918,
-   "stop": 0.00275460333592294,
+   "stop": 0.002754603335922889,
    "target": 0.00363082,
    "rr": 0.2,
    "rsi_1d": 57.6,
@@ -1131,7 +1355,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "MIRA",
@@ -1141,7 +1370,7 @@
    "dist_pct": -6.4,
    "gp_low": 0.028284059999999996,
    "gp_high": 0.033876779999999995,
-   "stop": 0.02408887859116035,
+   "stop": 0.024088878591158484,
    "target": 0.04173322,
    "rr": 0.0,
    "rsi_1d": 45.0,
@@ -1160,7 +1389,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 19.4,
+    "weeks": 65
+   }
   },
   {
    "coin": "XRP",
@@ -1170,7 +1404,7 @@
    "dist_pct": 9.6,
    "gp_low": 0.6946994,
    "gp_high": 0.7328522,
-   "stop": 0.6512207454340566,
+   "stop": 0.6512207454340508,
    "target": 0.7864478,
    "rr": 0.0,
    "rsi_1d": 47.1,
@@ -1189,7 +1423,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.0,
+    "weeks": 200
+   }
   },
   {
    "coin": "NVDAB",
@@ -1218,7 +1457,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 34.7,
+    "weeks": 28
+   }
   },
   {
    "coin": "COW",
@@ -1228,7 +1472,7 @@
    "dist_pct": 10.9,
    "gp_low": 0.089124,
    "gp_high": 0.100212,
-   "stop": 0.08049308395073215,
+   "stop": 0.08049308395073139,
    "target": 0.11578799999999999,
    "rr": 0.2,
    "rsi_1d": 69.3,
@@ -1247,7 +1491,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.3,
+    "weeks": 111
+   }
   },
   {
    "coin": "CHIP",
@@ -1276,7 +1525,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 34.4,
+    "weeks": 35
+   }
   },
   {
    "coin": "SOXLB",
@@ -1305,7 +1559,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 32.9,
+    "weeks": 24
+   }
   },
   {
    "coin": "CRCLB",
@@ -1334,7 +1593,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 32.9,
+    "weeks": 28
+   }
   },
   {
    "coin": "ALGO",
@@ -1344,7 +1608,7 @@
    "dist_pct": 11.3,
    "gp_low": 0.0844582,
    "gp_high": 0.09643660000000001,
-   "stop": 0.0744948899666604,
+   "stop": 0.07449488996665946,
    "target": 0.11326340000000001,
    "rr": 0.2,
    "rsi_1d": 54.6,
@@ -1363,7 +1627,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 51.7,
+    "weeks": 200
+   }
   },
   {
    "coin": "BCH",
@@ -1373,7 +1642,7 @@
    "dist_pct": 11.7,
    "gp_low": 158.7802,
    "gp_high": 166.2226,
-   "stop": 147.88128367979618,
+   "stop": 147.88128367979473,
    "target": 176.6774,
    "rr": 0.0,
    "rsi_1d": 46.8,
@@ -1392,7 +1661,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 36.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "ETH",
@@ -1402,7 +1676,7 @@
    "dist_pct": 13.7,
    "gp_low": 1325.06142,
    "gp_high": 1389.32646,
-   "stop": 1231.9817901566353,
+   "stop": 1231.9817901566255,
    "target": 1479.60354,
    "rr": 0.0,
    "rsi_1d": 52.3,
@@ -1421,7 +1695,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.8,
+    "weeks": 200
+   }
   },
   {
    "coin": "VIRTUAL",
@@ -1431,7 +1710,7 @@
    "dist_pct": 15.3,
    "gp_low": 0.26041359999999997,
    "gp_high": 0.2776168,
-   "stop": 0.23486736366565822,
+   "stop": 0.23486736366564556,
    "target": 0.3017832,
    "rr": 0.0,
    "rsi_1d": 52.6,
@@ -1450,7 +1729,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.9,
+    "weeks": 89
+   }
   },
   {
    "coin": "TAO",
@@ -1460,7 +1744,7 @@
    "dist_pct": 17.9,
    "gp_low": 144.1116,
    "gp_high": 154.0908,
-   "stop": 131.6993084655061,
+   "stop": 131.69930846550338,
    "target": 168.10920000000002,
    "rr": 0.0,
    "rsi_1d": 62.7,
@@ -1479,7 +1763,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 40.3,
+    "weeks": 141
+   }
   },
   {
    "coin": "MON",
@@ -1508,7 +1797,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": null,
+    "weeks": 3
+   }
   },
   {
    "coin": "NIGHT",
@@ -1537,7 +1831,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 51.5,
+    "weeks": 41
+   }
   },
   {
    "coin": "BIGTIME",
@@ -1547,7 +1846,7 @@
    "dist_pct": 54.0,
    "gp_low": 0.00379342,
    "gp_high": 0.0038824600000000003,
-   "stop": 0.003318960396101437,
+   "stop": 0.0033189603961012817,
    "target": 0.00400754,
    "rr": 0.0,
    "rsi_1d": 45.9,
@@ -1566,7 +1865,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.1,
+    "weeks": 89
+   }
   },
   {
    "coin": "SYN",
@@ -1576,7 +1880,7 @@
    "dist_pct": -54.7,
    "gp_low": 0.1751782799999999,
    "gp_high": 0.29126964,
-   "stop": 0.165542542696204,
+   "stop": 0.16554254269620355,
    "target": 0.45435035999999995,
    "rr": 0.0,
    "rsi_1d": 45.4,
@@ -1595,7 +1899,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 43.7,
+    "weeks": 200
+   }
   },
   {
    "coin": "ATOM",
@@ -1605,7 +1914,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.929356,
    "gp_high": 0.972028,
-   "stop": 0.8719304669481822,
+   "stop": 0.8719304669481658,
    "target": 1.0319720000000001,
    "rr": 1.7,
    "rsi_1d": 38.8,
@@ -1624,7 +1933,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.0,
+    "weeks": 200
+   }
   },
   {
    "coin": "ICP",
@@ -1634,7 +1948,7 @@
    "dist_pct": 0.0,
    "gp_low": 1.37199,
    "gp_high": 1.41987,
-   "stop": 1.2613325040872598,
+   "stop": 1.2613325040871828,
    "target": 1.48713,
    "rr": 0.5,
    "rsi_1d": 37.4,
@@ -1653,7 +1967,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.3,
+    "weeks": 200
+   }
   },
   {
    "coin": "FET",
@@ -1663,7 +1982,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.07814819999999999,
    "gp_high": 0.07920659999999999,
-   "stop": 0.07078791519181939,
+   "stop": 0.07078791519181601,
    "target": 0.0806934,
    "rr": 0.3,
    "rsi_1d": 33.2,
@@ -1682,7 +2001,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.5,
+    "weeks": 200
+   }
   },
   {
    "coin": "FF",
@@ -1692,7 +2016,7 @@
    "dist_pct": 0.0,
    "gp_low": 0.03945476,
    "gp_high": 0.04337588,
-   "stop": 0.03273563145705277,
+   "stop": 0.03273563145705183,
    "target": 0.048884119999999996,
    "rr": 1.3,
    "rsi_1d": 31.5,
@@ -1711,7 +2035,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.8,
+    "weeks": 64
+   }
   },
   {
    "coin": "RWUSD",
@@ -1740,7 +2069,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": null,
+    "weeks": 10
+   }
   },
   {
    "coin": "SUI",
@@ -1750,7 +2084,7 @@
    "dist_pct": 0.5,
    "gp_low": 0.5336951999999999,
    "gp_high": 0.5617175999999999,
-   "stop": 0.49580016388252884,
+   "stop": 0.495800163882524,
    "target": 0.6010823999999999,
    "rr": 0.5,
    "rsi_1d": 42.9,
@@ -1769,7 +2103,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 37.9,
+    "weeks": 190
+   }
   },
   {
    "coin": "2Z",
@@ -1779,7 +2118,7 @@
    "dist_pct": 0.6,
    "gp_low": 0.011886460000000001,
    "gp_high": 0.01270798,
-   "stop": 0.010752945153056493,
+   "stop": 0.010752945153054142,
    "target": 0.013862020000000001,
    "rr": 0.5,
    "rsi_1d": 43.0,
@@ -1798,7 +2137,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 27.0,
+    "weeks": 64
+   }
   },
   {
    "coin": "MMT",
@@ -1808,7 +2152,7 @@
    "dist_pct": 0.9,
    "gp_low": 0.1189468,
    "gp_high": 0.14182840000000002,
-   "stop": 0.09401483857726581,
+   "stop": 0.09401483857723854,
    "target": 0.1739716,
    "rr": 0.6,
    "rsi_1d": 51.9,
@@ -1827,7 +2171,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 46.0,
+    "weeks": 59
+   }
   },
   {
    "coin": "HBAR",
@@ -1837,7 +2186,7 @@
    "dist_pct": 1.4,
    "gp_low": 0.04295906,
    "gp_high": 0.04561178,
-   "stop": 0.03997139573457555,
+   "stop": 0.03997139573457457,
    "target": 0.04933822,
    "rr": 0.5,
    "rsi_1d": 43.9,
@@ -1856,7 +2205,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.8,
+    "weeks": 200
+   }
   },
   {
    "coin": "SOL",
@@ -1866,7 +2220,7 @@
    "dist_pct": 1.7,
    "gp_low": 55.830600000000004,
    "gp_high": 58.8378,
-   "stop": 52.1256787355599,
+   "stop": 52.125678735559376,
    "target": 63.062200000000004,
    "rr": 0.4,
    "rsi_1d": 45.3,
@@ -1885,7 +2239,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "IO",
@@ -1895,7 +2254,7 @@
    "dist_pct": 2.8,
    "gp_low": 0.0659602,
    "gp_high": 0.0683626,
-   "stop": 0.06051592483044442,
+   "stop": 0.06051592483044231,
    "target": 0.0717374,
    "rr": 0.1,
    "rsi_1d": 40.1,
@@ -1914,7 +2273,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.6,
+    "weeks": 132
+   }
   },
   {
    "coin": "DIA",
@@ -1924,7 +2288,7 @@
    "dist_pct": -3.0,
    "gp_low": 0.1482258,
    "gp_high": 0.1960554,
-   "stop": 0.11837186127351876,
+   "stop": 0.11837186127351626,
    "target": 0.2632446,
    "rr": 0.0,
    "rsi_1d": 58.6,
@@ -1943,7 +2307,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.5,
+    "weeks": 200
+   }
   },
   {
    "coin": "AVAX",
@@ -1953,7 +2322,7 @@
    "dist_pct": 3.7,
    "gp_low": 5.28676,
    "gp_high": 5.51188,
-   "stop": 4.942446827068837,
+   "stop": 4.94244682706877,
    "target": 5.82812,
    "rr": 0.1,
    "rsi_1d": 42.4,
@@ -1972,7 +2341,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 37.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "APT",
@@ -1982,7 +2356,7 @@
    "dist_pct": 4.5,
    "gp_low": 0.30902799999999997,
    "gp_high": 0.326164,
-   "stop": 0.28339591951428483,
+   "stop": 0.28339591951426557,
    "target": 0.350236,
    "rr": 0.2,
    "rsi_1d": 42.5,
@@ -2001,7 +2375,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.1,
+    "weeks": 200
+   }
   },
   {
    "coin": "TRUMP",
@@ -2011,7 +2390,7 @@
    "dist_pct": 4.6,
    "gp_low": 0.67529,
    "gp_high": 0.71477,
-   "stop": 0.6076214105746792,
+   "stop": 0.60762141057462,
    "target": 0.77023,
    "rr": 0.2,
    "rsi_1d": 42.7,
@@ -2030,7 +2409,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 29.0,
+    "weeks": 101
+   }
   },
   {
    "coin": "ARB",
@@ -2040,7 +2424,7 @@
    "dist_pct": -5.6,
    "gp_low": 0.11009,
    "gp_high": 0.14117000000000002,
-   "stop": 0.1014023815331317,
+   "stop": 0.1014023815331303,
    "target": 0.18483,
    "rr": 0.0,
    "rsi_1d": 45.1,
@@ -2059,7 +2443,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 44.1,
+    "weeks": 196
+   }
   },
   {
    "coin": "DOGE",
@@ -2069,7 +2458,7 @@
    "dist_pct": 5.9,
    "gp_low": 0.04392256,
    "gp_high": 0.045777280000000004,
-   "stop": 0.040816579722797515,
+   "stop": 0.04081657972279676,
    "target": 0.048382720000000004,
    "rr": 0.0,
    "rsi_1d": 45.3,
@@ -2088,7 +2477,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.8,
+    "weeks": 200
+   }
   },
   {
    "coin": "MOVE",
@@ -2098,7 +2492,7 @@
    "dist_pct": 5.9,
    "gp_low": 0.00360776,
    "gp_high": 0.00408488,
-   "stop": 0.0031690618443590973,
+   "stop": 0.0031690618443584325,
    "target": 0.00475512,
    "rr": 0.4,
    "rsi_1d": 67.9,
@@ -2117,7 +2511,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 26.8,
+    "weeks": 106
+   }
   },
   {
    "coin": "OP",
@@ -2127,7 +2526,7 @@
    "dist_pct": 6.0,
    "gp_low": 0.057639199999999995,
    "gp_high": 0.0597896,
-   "stop": 0.05290240532687873,
+   "stop": 0.05290240532687611,
    "target": 0.0628104,
    "rr": 0.0,
    "rsi_1d": 44.7,
@@ -2146,7 +2545,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.8,
+    "weeks": 200
+   }
   },
   {
    "coin": "PEPE",
@@ -2156,7 +2560,7 @@
    "dist_pct": 6.3,
    "gp_low": 2.9682999999999996e-06,
    "gp_high": 3.5479e-06,
-   "stop": 2.6985839808702724e-06,
+   "stop": 2.6985839808702546e-06,
    "target": 4.3621e-06,
    "rr": 0.6,
    "rsi_1d": 52.4,
@@ -2175,7 +2579,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 51.9,
+    "weeks": 190
+   }
   },
   {
    "coin": "XLM",
@@ -2185,7 +2594,7 @@
    "dist_pct": 6.6,
    "gp_low": 0.1023192,
    "gp_high": 0.1078296,
-   "stop": 0.09543222646896951,
+   "stop": 0.09543222646896858,
    "target": 0.11557039999999999,
    "rr": 0.0,
    "rsi_1d": 44.0,
@@ -2204,7 +2613,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 36.2,
+    "weeks": 200
+   }
   },
   {
    "coin": "DASH",
@@ -2214,7 +2628,7 @@
    "dist_pct": 7.2,
    "gp_low": 26.74972,
    "gp_high": 27.75436,
-   "stop": 24.721113652045965,
+   "stop": 24.721113652044647,
    "target": 29.16564,
    "rr": 0.0,
    "rsi_1d": 47.5,
@@ -2233,7 +2647,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 40.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "LINK",
@@ -2243,7 +2662,7 @@
    "dist_pct": 7.4,
    "gp_low": 7.0110980000000005,
    "gp_high": 7.247474,
-   "stop": 6.56100516339024,
+   "stop": 6.561005163390172,
    "target": 7.579526,
    "rr": 0.0,
    "rsi_1d": 47.7,
@@ -2262,7 +2681,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.9,
+    "weeks": 200
+   }
   },
   {
    "coin": "CATI",
@@ -2272,7 +2696,7 @@
    "dist_pct": 9.2,
    "gp_low": 0.0330424,
    "gp_high": 0.0400312,
-   "stop": 0.02712232870801551,
+   "stop": 0.027122328708015016,
    "target": 0.049848800000000006,
    "rr": 0.4,
    "rsi_1d": 59.9,
@@ -2291,7 +2715,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.9,
+    "weeks": 118
+   }
   },
   {
    "coin": "BTC",
@@ -2301,7 +2730,7 @@
    "dist_pct": 10.2,
    "gp_low": 43030.08718,
    "gp_high": 44755.00534,
-   "stop": 40290.71972504692,
+   "stop": 40290.71972504676,
    "target": 47178.10466,
    "rr": 0.0,
    "rsi_1d": 47.7,
@@ -2320,7 +2749,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 27.2,
+    "weeks": 200
+   }
   },
   {
    "coin": "NEAR",
@@ -2330,7 +2764,7 @@
    "dist_pct": -10.2,
    "gp_low": 2.492868,
    "gp_high": 3.242484,
-   "stop": 2.2820729571817484,
+   "stop": 2.2820729571817306,
    "target": 4.295516,
    "rr": 0.0,
    "rsi_1d": 36.2,
@@ -2349,7 +2783,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 43.0,
+    "weeks": 200
+   }
   },
   {
    "coin": "MSTRB",
@@ -2378,7 +2817,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 38.4,
+    "weeks": 26
+   }
   },
   {
    "coin": "HYPE",
@@ -2407,7 +2851,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": null,
+    "weeks": 13
+   }
   },
   {
    "coin": "LTC",
@@ -2417,7 +2866,7 @@
    "dist_pct": 15.5,
    "gp_low": 33.97192,
    "gp_high": 36.20296,
-   "stop": 31.705332905879743,
+   "stop": 31.705332905879168,
    "target": 39.337039999999995,
    "rr": 0.0,
    "rsi_1d": 52.6,
@@ -2436,7 +2885,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 43.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "AERO",
@@ -2465,7 +2919,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 47.5,
+    "weeks": 23
+   }
   },
   {
    "coin": "BMT",
@@ -2475,7 +2934,7 @@
    "dist_pct": -20.9,
    "gp_low": 0.019551979999999997,
    "gp_high": 0.026367739999999997,
-   "stop": 0.017490890483400853,
+   "stop": 0.017490890483400617,
    "target": 0.03594226,
    "rr": 0.0,
    "rsi_1d": 53.1,
@@ -2494,36 +2953,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
-  },
-  {
-   "coin": "MARSCOIN",
-   "price": 0.04,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 24.7,
-   "gp_low": 0.028386599999999998,
-   "gp_high": 0.0320658,
-   "stop": 0.023424391717040416,
-   "target": 0.0372342,
-   "rr": 0.0,
-   "rsi_1d": 52.6,
-   "rsi_4h": 45.6,
-   "atr_pct": 12.4,
-   "vol_ratio": 0.4,
-   "rs_btc_30d": 60.8,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 43.8,
+    "weeks": 92
+   }
   },
   {
    "coin": "EDEN",
@@ -2533,7 +2968,7 @@
    "dist_pct": -29.3,
    "gp_low": 0.07183699999999998,
    "gp_high": 0.104681,
-   "stop": 0.04992693105715189,
+   "stop": 0.04992693105715014,
    "target": 0.150819,
    "rr": 0.0,
    "rsi_1d": 45.1,
@@ -2552,7 +2987,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 50.4,
+    "weeks": 64
+   }
   },
   {
    "coin": "HOME",
@@ -2562,7 +3002,7 @@
    "dist_pct": 41.2,
    "gp_low": 0.0042403,
    "gp_high": 0.0053239,
-   "stop": 0.0031659415475550163,
+   "stop": 0.003165941547555066,
    "target": 0.006846100000000001,
    "rr": 0.0,
    "rsi_1d": 70.1,
@@ -2581,7 +3021,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.9,
+    "weeks": 80
+   }
   },
   {
    "coin": "RENDER",
@@ -2591,7 +3036,7 @@
    "dist_pct": -0.1,
    "gp_low": 1.01027,
    "gp_high": 1.06151,
-   "stop": 0.9387158617419218,
+   "stop": 0.9387158617419027,
    "target": 1.1334899999999999,
    "rr": 0.0,
    "rsi_1d": 39.9,
@@ -2610,7 +3055,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.4,
+    "weeks": 126
+   }
   },
   {
    "coin": "GRAM",
@@ -2639,7 +3089,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 25.9,
+    "weeks": 25
+   }
   },
   {
    "coin": "ONDO",
@@ -2649,7 +3104,7 @@
    "dist_pct": 0.9,
    "gp_low": 0.146613,
    "gp_high": 0.151569,
-   "stop": 0.1283039532174198,
+   "stop": 0.12830395321741703,
    "target": 0.158531,
    "rr": 0.2,
    "rsi_1d": 26.9,
@@ -2668,7 +3123,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.0,
+    "weeks": 89
+   }
   },
   {
    "coin": "ZRO",
@@ -2678,7 +3138,7 @@
    "dist_pct": -1.4,
    "gp_low": 0.620594,
    "gp_high": 0.649322,
-   "stop": 0.5453055576436296,
+   "stop": 0.5453055576436233,
    "target": 0.689678,
    "rr": 0.0,
    "rsi_1d": 35.0,
@@ -2697,7 +3157,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 37.1,
+    "weeks": 131
+   }
   },
   {
    "coin": "POL",
@@ -2707,7 +3172,7 @@
    "dist_pct": 1.5,
    "gp_low": 0.05434498,
    "gp_high": 0.05519674,
-   "stop": 0.05113125318442065,
+   "stop": 0.05113125318441987,
    "target": 0.05639326,
    "rr": 0.1,
    "rsi_1d": 32.5,
@@ -2726,7 +3191,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.6,
+    "weeks": 119
+   }
   },
   {
    "coin": "ME",
@@ -2736,7 +3206,7 @@
    "dist_pct": 3.0,
    "gp_low": 0.026725979999999996,
    "gp_high": 0.02950974,
-   "stop": 0.023886882766902415,
+   "stop": 0.023886882766899882,
    "target": 0.03342026,
    "rr": 0.5,
    "rsi_1d": 57.7,
@@ -2755,7 +3225,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 25.4,
+    "weeks": 106
+   }
   },
   {
    "coin": "PENGU",
@@ -2765,7 +3240,7 @@
    "dist_pct": 3.8,
    "gp_low": 0.003047194,
    "gp_high": 0.003143122,
-   "stop": 0.002797046286136244,
+   "stop": 0.00279704628613617,
    "target": 0.003277878,
    "rr": 0.0,
    "rsi_1d": 38.9,
@@ -2784,7 +3259,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 34.4,
+    "weeks": 105
+   }
   },
   {
    "coin": "DOT",
@@ -2794,7 +3274,7 @@
    "dist_pct": 4.2,
    "gp_low": 0.49103,
    "gp_high": 0.51539,
-   "stop": 0.4513785139009845,
+   "stop": 0.4513785139009689,
    "target": 0.54961,
    "rr": 0.1,
    "rsi_1d": 37.6,
@@ -2813,7 +3293,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 33.2,
+    "weeks": 200
+   }
   },
   {
    "coin": "QNT",
@@ -2823,7 +3308,7 @@
    "dist_pct": -4.2,
    "gp_low": 123.27207999999996,
    "gp_high": 176.64903999999999,
-   "stop": 113.97473003564585,
+   "stop": 113.97473003564605,
    "target": 251.63096,
    "rr": 0.0,
    "rsi_1d": 44.5,
@@ -2842,7 +3327,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 48.5,
+    "weeks": 200
+   }
   },
   {
    "coin": "FIL",
@@ -2852,7 +3342,7 @@
    "dist_pct": 4.6,
    "gp_low": 0.3917144,
    "gp_high": 0.4168472,
-   "stop": 0.3559626248305777,
+   "stop": 0.35596262483054864,
    "target": 0.4521528,
    "rr": 0.2,
    "rsi_1d": 44.1,
@@ -2871,7 +3361,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.4,
+    "weeks": 200
+   }
   },
   {
    "coin": "ZIL",
@@ -2881,7 +3376,7 @@
    "dist_pct": 7.9,
    "gp_low": 0.0007774839999999999,
    "gp_high": 0.000912892,
-   "stop": 0.0006433972455289696,
+   "stop": 0.0006433972455289307,
    "target": 0.001103108,
    "rr": 0.3,
    "rsi_1d": 56.8,
@@ -2900,7 +3395,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 30.3,
+    "weeks": 200
+   }
   },
   {
    "coin": "PROM",
@@ -2910,7 +3410,7 @@
    "dist_pct": 8.6,
    "gp_low": 2.465814,
    "gp_high": 3.6251819999999997,
-   "stop": 2.039830735027331,
+   "stop": 2.0398307350273344,
    "target": 5.253818,
    "rr": 0.7,
    "rsi_1d": 43.3,
@@ -2929,7 +3429,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 46.3,
+    "weeks": 197
+   }
   },
   {
    "coin": "ASTER",
@@ -2939,7 +3444,7 @@
    "dist_pct": 10.0,
    "gp_low": 0.3423202,
    "gp_high": 0.3598426,
-   "stop": 0.3187513495291135,
+   "stop": 0.31875134952910106,
    "target": 0.3844574,
    "rr": 0.0,
    "rsi_1d": 41.4,
@@ -2958,7 +3463,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 25.5,
+    "weeks": 63
+   }
   },
   {
    "coin": "WLD",
@@ -2968,7 +3478,7 @@
    "dist_pct": 20.6,
    "gp_low": 0.19204899999999997,
    "gp_high": 0.20943699999999998,
-   "stop": 0.17063239057901353,
+   "stop": 0.1706323905790091,
    "target": 0.233863,
    "rr": 0.0,
    "rsi_1d": 56.4,
@@ -2987,7 +3497,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 39.6,
+    "weeks": 178
+   }
   },
   {
    "coin": "INIT",
@@ -2997,7 +3512,7 @@
    "dist_pct": 41.5,
    "gp_low": 0.12178640000000002,
    "gp_high": 0.18018320000000002,
-   "stop": 0.07263454378284648,
+   "stop": 0.07263454378284556,
    "target": 0.2622168,
    "rr": 0.0,
    "rsi_1d": 60.4,
@@ -3016,7 +3531,12 @@
     "rr>=2": false
    },
    "layak": false,
-   "last_4h_close_ms": 1798344000000
+   "last_4h_close_ms": 1798344000000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 77.9,
+    "weeks": 87
+   }
   }
  ]
 }
