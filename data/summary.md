@@ -1,5 +1,5 @@
-# Ringkasan OHLCV — diperbarui 2026-12-27 11:20 WIB
-updated_ms: 1798345237317
+# Ringkasan OHLCV — diperbarui 2026-12-27 11:26 WIB
+updated_ms: 1798345614128
 Setup layak: UNI, AAVE
 Dianalisis: 104 coin | Dilewati: 0 (rincian di summary.json)
 Watchlist dilewati: -
@@ -51,3 +51,52 @@ Watchlist dilewati: -
 | RENDER | 1.009 | TURUN | DI BAWAH (-0.1%) | 1.01–1.062 | 0.9387 | 1.133 | 0.0 | 39.9/41.5 | 0.48x | -5.0% | 1/7 | - |
 | ONDO | 0.1529 | TURUN | DI ATAS (+0.9%) | 0.1466–0.1516 | 0.1283 | 0.1585 | 0.2 | 26.9/34.4 | 0.43x | -27.9% | 1/7 | - |
 | PENGU | 0.003261 | TURUN | DI ATAS (+3.8%) | 0.003047–0.003143 | 0.002797 | 0.003278 | 0.0 | 38.9/46.6 | 0.31x | -6.4% | 1/7 | - |
+
+## Derivatif (Binance USDT-M Futures)
+
+| Coin | Funding | OI 7h | Harga 7h | L/S | Taker B/S 7h | Catatan |
+|---|---|---|---|---|---|---|
+| UNI | +0.0100% | -11.3% | +1.7% | 1.46 | 1.00 | posisi ditutup, harga naik |
+| AAVE | -0.0071% | -1.0% | +0.1% | 1.35 | 0.95 | netral |
+| API3 | -0.1119% | +4.9% | +5.1% | 1.43 | 0.98 | short padat |
+| ZKC | -0.0814% | +28.5% | +7.7% | 1.18 | 0.99 | short padat, posisi baru, harga naik |
+| GUN | +0.0050% | +10.0% | +8.8% | 2.48 | 0.96 | posisi baru, harga naik |
+| HYPER | -0.1695% | +1.8% | +4.3% | 1.94 | 1.01 | short padat |
+| PIXEL | -0.0391% | +70.1% | +10.5% | 2.10 | 0.96 | short padat, posisi baru, harga naik |
+| ANIME | -0.3369% | +4.4% | +6.3% | 2.01 | 0.99 | short padat |
+| INJ | -0.0001% | -5.9% | +4.8% | 0.88 | 0.93 | posisi ditutup, harga naik, penjual agresif |
+| ENA | +0.0050% | -8.4% | +2.1% | 1.42 | 0.95 | posisi ditutup, harga naik, penjual agresif |
+| ZEC | +0.0100% | +15.3% | +20.8% | 0.73 | 1.00 | posisi baru, harga naik |
+| STRK | -0.0004% | -7.1% | +13.8% | 0.95 | 0.99 | posisi ditutup, harga naik |
+| ERA | -0.0802% | -12.7% | +4.2% | 1.04 | 0.95 | short padat, posisi ditutup, harga naik |
+| ORCA | -0.0555% | +56.3% | +4.4% | 1.08 | 0.99 | short padat, posisi baru, harga naik |
+| BEAMX | +0.0050% | -0.1% | -4.2% | 0.41 | 1.03 | netral |
+| TRX | +0.0100% | +1.2% | +2.3% | 1.51 | 1.00 | netral |
+| ID | -1.4244% | +305.2% | +12.3% | 1.22 | 0.98 | short padat, posisi baru, harga naik |
+| SAHARA | -1.1862% | +29.1% | +13.6% | 1.23 | 0.99 | short padat, posisi baru, harga naik |
+| SUPER | -0.0689% | +121.5% | +11.4% | 1.00 | 0.97 | short padat, posisi baru, harga naik |
+| CFG | -0.2111% | +0.3% | +18.1% | 0.91 | 0.92 | short padat, penjual agresif |
+| AT | -0.0051% | +26.6% | +19.7% | 0.74 | 0.98 | posisi baru, harga naik |
+| KAVA | -0.0070% | -4.3% | +2.9% | 0.91 | 0.96 | netral |
+| ADA | -0.0447% | +4.8% | -4.6% | 1.95 | 0.97 | short padat |
+| PUMP | +0.0050% | +8.5% | +11.5% | 1.06 | 0.98 | posisi baru, harga naik |
+| XPL | +0.0050% | -13.0% | -2.4% | 0.62 | 0.95 | posisi ditutup, harga turun |
+| NOT | -0.0091% | -38.8% | +5.3% | 0.97 | 0.94 | posisi ditutup, harga naik, penjual agresif |
+| SKY | +0.0050% | +11.0% | -1.3% | 0.50 | 0.97 | posisi baru, harga turun |
+| XRP | +0.0068% | +4.0% | +3.3% | 2.15 | 1.00 | netral |
+| ETH | -0.0015% | -4.4% | +2.4% | 1.47 | 0.98 | netral |
+| VIRTUAL | +0.0050% | -19.4% | +4.8% | 0.88 | 0.92 | posisi ditutup, harga naik, penjual agresif |
+| TAO | +0.0045% | +12.2% | +6.4% | 1.32 | 0.99 | posisi baru, harga naik |
+| ATOM | -0.0012% | +1.1% | -0.6% | 1.13 | 0.94 | penjual agresif |
+| SUI | +0.0014% | +3.7% | -3.5% | 1.78 | 0.97 | netral |
+| SOL | +0.0041% | +5.8% | +0.7% | 2.80 | 0.98 | akun long padat, posisi baru, harga naik |
+| AVAX | -0.0006% | +5.7% | -4.5% | 1.34 | 0.96 | posisi baru, harga turun |
+| OP | +0.0032% | -5.7% | +6.0% | 1.20 | 0.93 | posisi ditutup, harga naik, penjual agresif |
+| LINK | +0.0054% | -9.7% | -1.1% | 1.77 | 0.96 | posisi ditutup, harga turun |
+| BTC | +0.0080% | +2.3% | +6.2% | 1.39 | 1.00 | netral |
+| NEAR | +0.0085% | -2.2% | -3.8% | 1.18 | 0.96 | netral |
+| RENDER | -0.0078% | -7.1% | -4.4% | 1.10 | 0.95 | posisi ditutup, harga turun |
+| ONDO | -0.0126% | +106.8% | -18.5% | 1.17 | 0.96 | posisi baru, harga turun |
+| PENGU | +0.0050% | +0.5% | -1.2% | 0.76 | 0.93 | penjual agresif |
+
+Gagal diambil: -
