@@ -8,6 +8,7 @@ STABLE = set("USDC FDUSD TUSD USDP DAI BUSD USDE USD1 PYUSD RLUSD XUSD BFUSD EUR
 MS = {"1w": 604_800_000, "1d": 86_400_000, "4h": 14_400_000}
 LIMIT = {"1w": 201, "1d": 1000, "4h": 600}  # candle terakhir belum tutup, dibuang
 MIN_ROWS = {"1w": 1, "1d": 60, "4h": 60}  # coin baru boleh punya sejarah mingguan pendek
+EXPORT_BARS = 540  # candle 4h yang dikirim ke GitHub (90 hari), watchlist saja
 
 def get(url):
     for attempt in range(3):
@@ -69,6 +70,20 @@ def one(job):
         w.writerows(rows)
     return coin, tf, name
 
+def export_candles(failed):
+    """Salin candle 4h watchlist ke data/candles/ agar ikut di-push (untuk chart)."""
+    os.makedirs("data/candles", exist_ok=True)
+    for coin in COINS:
+        out = f"data/candles/{coin}.csv"
+        if f"{coin}:4h" in failed:  # jangan biarkan file basi
+            if os.path.exists(out):
+                os.remove(out)
+            continue
+        with open(f"data/4h/{coin}.csv") as f:
+            lines = f.read().splitlines()
+        with open(out, "w") as f:
+            f.write("\n".join(lines[:1] + lines[1:][-EXPORT_BARS:]) + "\n")
+
 def main():
     now = int(time.time() * 1000)
     coins = universe()
@@ -82,6 +97,7 @@ def main():
                 meta["sources"][f"{coin}:{tf}"] = src
             else:
                 meta["failed"].append(f"{coin}:{tf}")
+    export_candles(meta["failed"])
     with open("data/meta.json", "w") as f:
         json.dump(meta, f, indent=1)
     if len(meta["failed"]) > len(coins):  # lebih dari separuh gagal
