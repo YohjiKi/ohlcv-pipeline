@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798430824262,
+ "updated_ms": 1798434424660,
  "skipped": [
   "ANTB"
  ],
@@ -274,6 +274,40 @@
     "trend": "TURUN",
     "rsi": 42.5,
     "weeks": 200
+   }
+  },
+  {
+   "coin": "SKY",
+   "price": 0.04459,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 1.0,
+   "gp_low": 0.0406512,
+   "gp_high": 0.04414560000000001,
+   "stop": 0.03690691575937598,
+   "target": 0.0490544,
+   "rr": 0.6,
+   "rsi_1d": 46.8,
+   "rsi_4h": 53.8,
+   "atr_pct": 8.4,
+   "vol_ratio": 0.33,
+   "rs_btc_30d": 2.6,
+   "score": 4,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798430400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.7,
+    "weeks": 67
    }
   },
   {
@@ -2348,40 +2382,6 @@
     "trend": "DATA PENDEK",
     "rsi": 35.3,
     "weeks": 29
-   }
-  },
-  {
-   "coin": "BARD",
-   "price": 0.0814,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 9.2,
-   "gp_low": 0.06377459999999999,
-   "gp_high": 0.07450979999999999,
-   "stop": 0.05157067946953436,
-   "target": 0.0895902,
-   "rr": 0.3,
-   "rsi_1d": 54.2,
-   "rsi_4h": 46.5,
-   "atr_pct": 15.0,
-   "vol_ratio": 0.33,
-   "rs_btc_30d": 23.1,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798430400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 32.9,
-    "weeks": 67
    }
   },
   {
