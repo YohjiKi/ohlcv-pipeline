@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798463223576,
+ "updated_ms": 1798466824050,
  "skipped": [
   "ANTB",
   "MINIMAXB"
@@ -890,40 +890,6 @@
    }
   },
   {
-   "coin": "DYM",
-   "price": 0.00847,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.007922499999999999,
-   "gp_high": 0.0085525,
-   "stop": 0.0068468428854285375,
-   "target": 0.0094375,
-   "rr": 0.6,
-   "rsi_1d": 47.3,
-   "rsi_4h": 51.1,
-   "atr_pct": 12.7,
-   "vol_ratio": 3.47,
-   "rs_btc_30d": -6.8,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798459200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 32.8,
-    "weeks": 151
-   }
-  },
-  {
    "coin": "KORUB",
    "price": 6.05,
    "trend": "TURUN",
@@ -955,6 +921,40 @@
     "trend": "DATA PENDEK",
     "rsi": 34.3,
     "weeks": 23
+   }
+  },
+  {
+   "coin": "DYM",
+   "price": 0.00847,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.007922499999999999,
+   "gp_high": 0.0085525,
+   "stop": 0.0068468428854285375,
+   "target": 0.0094375,
+   "rr": 0.6,
+   "rsi_1d": 47.3,
+   "rsi_4h": 51.1,
+   "atr_pct": 12.7,
+   "vol_ratio": 3.47,
+   "rs_btc_30d": -6.8,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798459200000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.8,
+    "weeks": 151
    }
   },
   {
@@ -1227,40 +1227,6 @@
     "trend": "TURUN",
     "rsi": 35.5,
     "weeks": 104
-   }
-  },
-  {
-   "coin": "FORM",
-   "price": 0.11,
-   "trend": "TURUN",
-   "zone": "DI BAWAH",
-   "dist_pct": -3.9,
-   "gp_low": 0.11443,
-   "gp_high": 0.12199,
-   "stop": 0.10105888199346395,
-   "target": 0.13261,
-   "rr": 0.0,
-   "rsi_1d": 39.1,
-   "rsi_4h": 33.9,
-   "atr_pct": 12.2,
-   "vol_ratio": 1.23,
-   "rs_btc_30d": -14.9,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798459200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 34.2,
-    "weeks": 93
    }
   },
   {
@@ -3542,40 +3508,6 @@
    }
   },
   {
-   "coin": "JUP",
-   "price": 0.187,
-   "trend": "NAIK",
-   "zone": "DI BAWAH",
-   "dist_pct": -6.0,
-   "gp_low": 0.19883119999999999,
-   "gp_high": 0.2392856,
-   "stop": 0.183912125542394,
-   "target": 0.2961144,
-   "rr": 0.0,
-   "rsi_1d": 44.4,
-   "rsi_4h": 37.0,
-   "atr_pct": 8.0,
-   "vol_ratio": 0.51,
-   "rs_btc_30d": -4.3,
-   "score": 1,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798459200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 44.0,
-    "weeks": 152
-   }
-  },
-  {
    "coin": "BTC",
    "price": 48152.4,
    "trend": "TURUN",
@@ -3712,6 +3644,40 @@
    }
   },
   {
+   "coin": "TSLAB",
+   "price": 384.91,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 11.2,
+   "gp_low": 323.26664,
+   "gp_high": 346.24232,
+   "stop": 312.20530313133435,
+   "target": 378.51768,
+   "rr": 0.0,
+   "rsi_1d": 57.3,
+   "rsi_4h": 28.6,
+   "atr_pct": 2.9,
+   "vol_ratio": 0.25,
+   "rs_btc_30d": 16.4,
+   "score": 1,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": false,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798459200000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 50.4,
+    "weeks": 29
+   }
+  },
+  {
    "coin": "HYPE",
    "price": 67.99,
    "trend": "TURUN",
@@ -3743,40 +3709,6 @@
     "trend": "DATA PENDEK",
     "rsi": null,
     "weeks": 14
-   }
-  },
-  {
-   "coin": "MIRA",
-   "price": 0.02485,
-   "trend": "TURUN",
-   "zone": "DI BAWAH",
-   "dist_pct": -12.1,
-   "gp_low": 0.028284059999999996,
-   "gp_high": 0.033876779999999995,
-   "stop": 0.024095677263218592,
-   "target": 0.04173322,
-   "rr": 0.0,
-   "rsi_1d": 46.6,
-   "rsi_4h": 42.8,
-   "atr_pct": 16.9,
-   "vol_ratio": 0.93,
-   "rs_btc_30d": -2.3,
-   "score": 1,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798459200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 20.7,
-    "weeks": 66
    }
   },
   {
