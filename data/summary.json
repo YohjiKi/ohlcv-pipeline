@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798538823852,
+ "updated_ms": 1798542424401,
  "skipped": [
   "ANTB",
   "PREDICT"
@@ -1570,40 +1570,6 @@
    }
   },
   {
-   "coin": "GRAM",
-   "price": 0.7,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.677574,
-   "gp_high": 0.718062,
-   "stop": 0.631264403776463,
-   "target": 0.774938,
-   "rr": 1.1,
-   "rsi_1d": 37.4,
-   "rsi_4h": 37.9,
-   "atr_pct": 6.6,
-   "vol_ratio": 1.27,
-   "rs_btc_30d": -8.4,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798531200000,
-   "w1": {
-    "trend": "DATA PENDEK",
-    "rsi": 25.0,
-    "weeks": 26
-   }
-  },
-  {
    "coin": "XPL",
    "price": 0.02388,
    "trend": "TURUN",
@@ -1635,6 +1601,40 @@
     "trend": "TURUN",
     "rsi": 25.3,
     "weeks": 66
+   }
+  },
+  {
+   "coin": "GRAM",
+   "price": 0.7,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.677574,
+   "gp_high": 0.718062,
+   "stop": 0.631264403776463,
+   "target": 0.774938,
+   "rr": 1.1,
+   "rsi_1d": 37.4,
+   "rsi_4h": 37.9,
+   "atr_pct": 6.6,
+   "vol_ratio": 1.27,
+   "rs_btc_30d": -8.4,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798531200000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 25.0,
+    "weeks": 26
    }
   },
   {
@@ -1706,40 +1706,6 @@
    }
   },
   {
-   "coin": "CRV",
-   "price": 0.1309,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.12434980000000001,
-   "gp_high": 0.13286740000000002,
-   "stop": 0.1145066348137209,
-   "target": 0.1448326,
-   "rr": 0.8,
-   "rsi_1d": 39.4,
-   "rsi_4h": 44.7,
-   "atr_pct": 7.5,
-   "vol_ratio": 0.78,
-   "rs_btc_30d": -6.6,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798531200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 31.9,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "WLFI",
    "price": 0.0064,
    "trend": "TURUN",
@@ -1771,6 +1737,40 @@
     "trend": "TURUN",
     "rsi": 15.0,
     "weeks": 69
+   }
+  },
+  {
+   "coin": "CRV",
+   "price": 0.1309,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.12434980000000001,
+   "gp_high": 0.13286740000000002,
+   "stop": 0.1145066348137209,
+   "target": 0.1448326,
+   "rr": 0.8,
+   "rsi_1d": 39.4,
+   "rsi_4h": 44.7,
+   "atr_pct": 7.5,
+   "vol_ratio": 0.78,
+   "rs_btc_30d": -6.6,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798531200000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.9,
+    "weeks": 200
    }
   },
   {
@@ -2791,40 +2791,6 @@
     "trend": "CAMPUR",
     "rsi": 42.0,
     "weeks": 200
-   }
-  },
-  {
-   "coin": "OPEN",
-   "price": 0.0742,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 11.2,
-   "gp_low": 0.062457,
-   "gp_high": 0.066741,
-   "stop": 0.05709289689508214,
-   "target": 0.072759,
-   "rr": 0.0,
-   "rsi_1d": 51.2,
-   "rsi_4h": 46.5,
-   "atr_pct": 7.2,
-   "vol_ratio": 2.95,
-   "rs_btc_30d": 15.7,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798531200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 32.4,
-    "weeks": 68
    }
   },
   {
