@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798546023514,
+ "updated_ms": 1798549624008,
  "skipped": [
   "ANTB",
   "PREDICT"
@@ -1978,6 +1978,40 @@
    }
   },
   {
+   "coin": "MEGA",
+   "price": 0.03461,
+   "trend": "TURUN",
+   "zone": "DI BAWAH",
+   "dist_pct": -5.6,
+   "gp_low": 0.03667198,
+   "gp_high": 0.041807739999999996,
+   "stop": 0.03431979494950496,
+   "target": 0.04902226,
+   "rr": 0.0,
+   "rsi_1d": 35.9,
+   "rsi_4h": 37.3,
+   "atr_pct": 6.8,
+   "vol_ratio": 0.72,
+   "rs_btc_30d": 10.0,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798545600000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 30.5,
+    "weeks": 35
+   }
+  },
+  {
    "coin": "PEPE",
    "price": 3.76e-06,
    "trend": "NAIK",
@@ -2009,40 +2043,6 @@
     "trend": "TURUN",
     "rsi": 49.0,
     "weeks": 191
-   }
-  },
-  {
-   "coin": "BEAMX",
-   "price": 0.003378,
-   "trend": "NAIK",
-   "zone": "DI ATAS",
-   "dist_pct": 6.1,
-   "gp_low": 0.0023165240000000004,
-   "gp_high": 0.003184412,
-   "stop": 0.002067273272279341,
-   "target": 0.004403588,
-   "rr": 0.8,
-   "rsi_1d": 48.5,
-   "rsi_4h": 48.9,
-   "atr_pct": 7.4,
-   "vol_ratio": 1.28,
-   "rs_btc_30d": 28.8,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798545600000,
-   "w1": {
-    "trend": "CAMPUR",
-    "rsi": 55.8,
-    "weeks": 163
    }
   },
   {
