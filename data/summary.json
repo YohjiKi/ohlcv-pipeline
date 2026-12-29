@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798520823769,
+ "updated_ms": 1798524424062,
  "skipped": [
   "ANTB",
   "PREDICT"
@@ -751,40 +751,6 @@
     "trend": "TURUN",
     "rsi": 32.4,
     "weeks": 68
-   }
-  },
-  {
-   "coin": "BMNRB",
-   "price": 13.51,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 16.3,
-   "gp_low": 10.94242,
-   "gp_high": 11.61946,
-   "stop": 10.05133695180261,
-   "target": 12.57054,
-   "rr": 0.0,
-   "rsi_1d": 52.6,
-   "rsi_4h": 51.0,
-   "atr_pct": 6.6,
-   "vol_ratio": 1.18,
-   "rs_btc_30d": 15.6,
-   "score": 5,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": true,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798516800000,
-   "w1": {
-    "trend": "DATA PENDEK",
-    "rsi": 42.5,
-    "weeks": 21
    }
   },
   {
@@ -2009,6 +1975,40 @@
     "trend": "TURUN",
     "rsi": 39.9,
     "weeks": 179
+   }
+  },
+  {
+   "coin": "AEVO",
+   "price": 0.01618,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 21.7,
+   "gp_low": 0.012515100000000001,
+   "gp_high": 0.0132963,
+   "stop": 0.011391377994963887,
+   "target": 0.0143937,
+   "rr": 0.0,
+   "rsi_1d": 60.4,
+   "rsi_4h": 74.6,
+   "atr_pct": 6.9,
+   "vol_ratio": 2.79,
+   "rs_btc_30d": 19.8,
+   "score": 4,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": false,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798516800000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.7,
+    "weeks": 146
    }
   },
   {
