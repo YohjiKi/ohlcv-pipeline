@@ -1,7 +1,7 @@
-# Ringkasan OHLCV — diperbarui 2026-12-29 07:07 WIB
-updated_ms: 1798502823840
+# Ringkasan OHLCV — diperbarui 2026-12-29 08:07 WIB
+updated_ms: 1798506423531
 Setup layak: RUNE
-Dianalisis: 122 coin | Dilewati: 3 (rincian di summary.json)
+Dianalisis: 120 coin | Dilewati: 3 (rincian di summary.json)
 Watchlist dilewati: -
 
 | Coin | Harga | Leg | Zona (jarak) | Entry | SL | Target | R/R | RSI 1D/4H | Vol | RS BTC 30h | Skor | Layak | Tren 1W | RSI 1W | Minggu |
@@ -22,7 +22,6 @@ Watchlist dilewati: -
 | HUMA | 0.0056 | TURUN | DI ATAS (+10.5%) | 0.004791–0.005066 | 0.00421 | 0.005454 | 0.0 | 45.7/67.8 | 4.45x | +5.3% | 5/7 | - | TURUN | 34.1 | 83 |
 | IRENB | 13.96 | TURUN | DI ATAS (+10.8%) | 11.93–12.6 | 10.79 | 13.53 | 0.0 | 50.2/60.2 | 2.78x | +19.7% | 5/7 | - | DATA PENDEK | 30.1 | 21 |
 | FOGO | 0.0014 | TURUN | DI ATAS (+13.5%) | 0.001131–0.001233 | 0.0009629 | 0.001377 | 0.0 | 53.7/61.0 | 3.27x | +18.1% | 5/7 | - | TURUN | 19.4 | 50 |
-| SFP | 0.1575 | TURUN | DI ATAS (+13.6%) | 0.1292–0.1386 | 0.117 | 0.152 | 0.0 | 50.5/50.8 | 17.84x | +11.2% | 5/7 | - | TURUN | 34.8 | 200 |
 | PENDLE | 1.023 | TURUN | DI ATAS (+15.1%) | 0.85–0.8885 | 0.773 | 0.9425 | 0.0 | 51.9/66.1 | 1.31x | +5.2% | 5/7 | - | TURUN | 34.6 | 182 |
 | SOXLB | 39.65 | TURUN | DI ATAS (+15.7%) | 30.04–34.28 | 25.24 | 40.22 | 0.0 | 49.4/58.2 | 1.62x | +26.9% | 5/7 | - | DATA PENDEK | 32.0 | 25 |
 | MEME | 0.000376 | NAIK | DI BAWAH (-16.0%) | 0.0004476–0.0005871 | 0.0003937 | 0.0007829 | 0.0 | 52.9/54.4 | 2.0x | +51.2% | 5/7 | - | TURUN | 41.5 | 165 |
@@ -36,6 +35,7 @@ Watchlist dilewati: -
 | GRAM | 0.71 | TURUN | IN ZONE (+0.0%) | 0.6776–0.7181 | 0.6313 | 0.7749 | 0.8 | 37.4/42.9 | 1.27x | -8.4% | 4/7 | - | DATA PENDEK | 25.0 | 26 |
 | HBAR | 0.04546 | TURUN | IN ZONE (+0.0%) | 0.04296–0.04561 | 0.0401 | 0.04934 | 0.7 | 41.3/44.3 | 0.87x | +4.3% | 4/7 | - | TURUN | 32.4 | 200 |
 | MMT | 0.1378 | TURUN | IN ZONE (+0.0%) | 0.1189–0.1418 | 0.09625 | 0.174 | 0.9 | 50.3/42.5 | 0.3x | +26.4% | 4/7 | - | TURUN | 46.9 | 60 |
+| RAY | 1.299 | NAIK | IN ZONE (+0.0%) | 0.9862–1.325 | 0.896 | 1.802 | 1.2 | 53.2/49.1 | 0.84x | +18.6% | 4/7 | - | CAMPUR | 50.4 | 200 |
 | SOL | 60.12 | TURUN | DI ATAS (+2.2%) | 55.83–58.84 | 52.34 | 63.06 | 0.4 | 45.8/52.4 | 0.63x | +2.7% | 4/7 | - | TURUN | 33.6 | 200 |
 | ETH | 1,575 | TURUN | DI ATAS (+13.3%) | 1,325–1,389 | 1,237 | 1,480 | 0.0 | 51.8/53.6 | 0.82x | +13.0% | 4/7 | - | TURUN | 35.3 | 200 |
 | ONDO | 0.15 | TURUN | IN ZONE (+0.0%) | 0.1466–0.1516 | 0.1297 | 0.1585 | 0.4 | 26.0/42.1 | 0.58x | -30.3% | 3/7 | - | TURUN | 32.7 | 90 |
@@ -56,42 +56,41 @@ Watchlist dilewati: -
 
 | Coin | Funding | OI 7h | Harga 7h | L/S | Taker B/S 7h | Catatan |
 |---|---|---|---|---|---|---|
-| RUNE | -0.0025% | +1.9% | +3.7% | 1.53 | 0.97 | netral |
-| UNI | +0.0098% | -4.7% | +5.6% | 1.55 | 1.00 | netral |
-| ZEC | +0.0100% | +9.5% | +4.4% | 0.84 | 1.02 | posisi baru, harga naik |
-| AAVE | +0.0036% | +0.4% | +4.3% | 1.23 | 0.97 | netral |
-| DIA | -0.0276% | +297.1% | +41.6% | 0.92 | 1.00 | posisi baru, harga naik |
-| SKY | +0.0050% | -9.1% | -0.1% | 0.71 | 0.98 | posisi ditutup, harga turun |
-| HYPER | -0.0898% | +39.1% | +5.7% | 1.46 | 0.95 | short padat, posisi baru, harga naik |
-| BEAMX | +0.0050% | -1.8% | -2.1% | 0.39 | 1.02 | netral |
-| HUMA | -0.0713% | -23.1% | +5.8% | 1.08 | 0.92 | short padat, posisi ditutup, harga naik, penjual agresif |
-| FOGO | -0.0012% | +22.0% | +7.3% | 0.95 | 0.92 | posisi baru, harga naik, penjual agresif |
-| SFP | +0.0100% | +6.5% | +0.3% | 1.50 | 1.01 | posisi baru, harga naik |
-| PENDLE | +0.0100% | -6.4% | +6.6% | 0.93 | 0.92 | posisi ditutup, harga naik, penjual agresif |
-| MEME | -0.0398% | -0.1% | -1.0% | 0.77 | 0.97 | short padat |
-| PROM | +0.0673% | -3.2% | +15.5% | 0.38 | 1.00 | long overheat |
-| ONG | -0.0108% | +20.6% | +5.1% | 1.01 | 0.99 | posisi baru, harga naik |
-| SUI | -0.0036% | +8.6% | -4.2% | 1.61 | 0.96 | posisi baru, harga turun |
-| ENA | -0.0022% | -6.1% | +1.5% | 1.43 | 0.95 | posisi ditutup, harga naik |
-| ADA | +0.0016% | +3.0% | -5.7% | 1.88 | 0.98 | netral |
-| ZRO | +0.0050% | +15.3% | -15.7% | 0.49 | 0.93 | posisi baru, harga turun, penjual agresif |
-| GRAM | +0.0010% | +12.4% | -5.1% | 1.19 | 0.96 | posisi baru, harga turun |
-| HBAR | +0.0018% | -4.4% | -2.6% | 0.92 | 0.96 | netral |
-| MMT | +0.0050% | -14.5% | -2.5% | 0.48 | 0.92 | posisi ditutup, harga turun, penjual agresif |
-| SOL | +0.0082% | +4.2% | -0.8% | 3.14 | 0.98 | akun long padat |
-| ETH | +0.0046% | +0.1% | +1.7% | 1.76 | 0.99 | netral |
-| ONDO | +0.0038% | -10.0% | -5.2% | 1.12 | 0.99 | posisi ditutup, harga turun |
-| OP | -0.0042% | -7.7% | -5.9% | 0.91 | 0.93 | posisi ditutup, harga turun, penjual agresif |
-| AVAX | +0.0063% | +2.0% | -3.6% | 1.30 | 1.01 | netral |
-| LINK | +0.0063% | -4.1% | -4.2% | 1.55 | 0.96 | netral |
-| BTC | +0.0058% | +1.2% | +2.0% | 1.68 | 1.02 | netral |
-| NEAR | +0.0100% | +6.7% | -1.9% | 1.16 | 0.96 | posisi baru, harga turun |
-| VIRTUAL | -0.0004% | -8.3% | +4.0% | 0.88 | 0.94 | posisi ditutup, harga naik, penjual agresif |
-| PENGU | +0.0029% | -1.1% | -2.2% | 0.70 | 0.95 | penjual agresif |
+| RUNE | -0.0002% | +1.9% | +4.2% | 1.53 | 0.97 | netral |
+| UNI | +0.0100% | -4.7% | +5.0% | 1.55 | 1.00 | netral |
+| ZEC | +0.0100% | +9.5% | +4.1% | 0.84 | 1.02 | posisi baru, harga naik |
+| AAVE | +0.0083% | +0.4% | +3.9% | 1.23 | 0.97 | netral |
+| DIA | -0.0311% | +297.1% | +41.8% | 0.92 | 1.00 | short padat, posisi baru, harga naik |
+| SKY | +0.0050% | -9.1% | -0.7% | 0.71 | 0.98 | posisi ditutup, harga turun |
+| HYPER | -0.3800% | +39.1% | +27.7% | 1.46 | 0.95 | short padat, posisi baru, harga naik |
+| BEAMX | +0.0050% | -1.8% | -1.7% | 0.39 | 1.02 | netral |
+| HUMA | -0.0166% | -23.1% | +5.1% | 1.08 | 0.92 | posisi ditutup, harga naik, penjual agresif |
+| FOGO | -0.0025% | +22.0% | +8.8% | 0.95 | 0.92 | posisi baru, harga naik, penjual agresif |
+| PENDLE | +0.0100% | -6.4% | +7.8% | 0.93 | 0.92 | posisi ditutup, harga naik, penjual agresif |
+| MEME | -0.0584% | -0.1% | -0.7% | 0.77 | 0.97 | short padat |
+| PROM | +0.0466% | -3.2% | +15.5% | 0.38 | 1.00 | netral |
+| ONG | -0.0040% | +20.6% | +3.9% | 1.01 | 0.99 | posisi baru, harga naik |
+| SUI | -0.0054% | +8.6% | -4.1% | 1.61 | 0.96 | posisi baru, harga turun |
+| ENA | -0.0021% | -6.1% | +1.4% | 1.43 | 0.95 | posisi ditutup, harga naik |
+| ADA | +0.0007% | +3.0% | -5.4% | 1.88 | 0.98 | netral |
+| ZRO | +0.0050% | +15.3% | -15.9% | 0.49 | 0.93 | posisi baru, harga turun, penjual agresif |
+| GRAM | +0.0015% | +12.4% | -5.0% | 1.19 | 0.96 | posisi baru, harga turun |
+| HBAR | +0.0028% | -4.4% | -2.1% | 0.92 | 0.96 | netral |
+| MMT | +0.0050% | -14.5% | -2.2% | 0.48 | 0.92 | posisi ditutup, harga turun, penjual agresif |
+| SOL | +0.0085% | +4.2% | -1.0% | 3.14 | 0.98 | akun long padat |
+| ETH | +0.0014% | +0.1% | +1.7% | 1.76 | 0.99 | netral |
+| ONDO | +0.0025% | -10.0% | -5.9% | 1.12 | 0.99 | posisi ditutup, harga turun |
+| OP | -0.0045% | -7.7% | -6.0% | 0.91 | 0.93 | posisi ditutup, harga turun, penjual agresif |
+| AVAX | +0.0037% | +2.0% | -3.6% | 1.30 | 1.01 | netral |
+| LINK | +0.0081% | -4.1% | -4.3% | 1.55 | 0.96 | netral |
+| BTC | +0.0046% | +1.2% | +1.9% | 1.68 | 1.02 | netral |
+| NEAR | +0.0100% | +6.7% | -2.1% | 1.16 | 0.96 | posisi baru, harga turun |
+| VIRTUAL | +0.0036% | -8.3% | +3.6% | 0.88 | 0.94 | posisi ditutup, harga naik, penjual agresif |
+| PENGU | -0.0056% | -1.1% | -2.4% | 0.70 | 0.95 | penjual agresif |
 | RENDER | +0.0050% | -4.9% | -4.4% | 0.94 | 0.97 | netral |
-| INJ | +0.0017% | -3.7% | -1.3% | 0.76 | 0.95 | netral |
-| ATOM | -0.0130% | -4.2% | -6.6% | 1.12 | 0.94 | penjual agresif |
-| XRP | +0.0028% | -1.0% | -1.3% | 2.07 | 0.99 | netral |
-| TAO | -0.0011% | -4.2% | +5.4% | 1.64 | 0.98 | netral |
+| INJ | +0.0029% | -3.7% | -2.0% | 0.76 | 0.95 | netral |
+| ATOM | -0.0112% | -4.2% | -6.7% | 1.12 | 0.94 | penjual agresif |
+| XRP | +0.0036% | -1.0% | -1.3% | 2.07 | 0.99 | netral |
+| TAO | -0.0001% | -4.2% | +5.2% | 1.64 | 0.98 | netral |
 
-Gagal diambil: -
+Gagal diambil: RAY
