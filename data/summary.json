@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798574824018,
+ "updated_ms": 1798578424014,
  "skipped": [
   "ANTB"
  ],
@@ -1501,40 +1501,6 @@
    }
   },
   {
-   "coin": "ZIL",
-   "price": 0.000937,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 2.6,
-   "gp_low": 0.0007774839999999999,
-   "gp_high": 0.000912892,
-   "stop": 0.000634858175991782,
-   "target": 0.001103108,
-   "rr": 0.5,
-   "rsi_1d": 52.1,
-   "rsi_4h": 39.3,
-   "atr_pct": 15.2,
-   "vol_ratio": 1.65,
-   "rs_btc_30d": 35.7,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798574400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 34.7,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "MORPHO",
    "price": 1.459,
    "trend": "TURUN",
@@ -1603,40 +1569,6 @@
    }
   },
   {
-   "coin": "FOGO",
-   "price": 0.00128,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 3.8,
-   "gp_low": 0.00113054,
-   "gp_high": 0.00123302,
-   "stop": 0.0009629445751273078,
-   "target": 0.00137698,
-   "rr": 0.3,
-   "rsi_1d": 53.7,
-   "rsi_4h": 48.4,
-   "atr_pct": 13.1,
-   "vol_ratio": 3.27,
-   "rs_btc_30d": 18.1,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798574400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 19.4,
-    "weeks": 50
-   }
-  },
-  {
    "coin": "YB",
    "price": 0.0584,
    "trend": "TURUN",
@@ -1668,6 +1600,40 @@
     "trend": "TURUN",
     "rsi": 38.3,
     "weeks": 63
+   }
+  },
+  {
+   "coin": "FOGO",
+   "price": 0.00128,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 3.8,
+   "gp_low": 0.00113054,
+   "gp_high": 0.00123302,
+   "stop": 0.0009629445751273078,
+   "target": 0.00137698,
+   "rr": 0.3,
+   "rsi_1d": 53.7,
+   "rsi_4h": 48.4,
+   "atr_pct": 13.1,
+   "vol_ratio": 3.27,
+   "rs_btc_30d": 18.1,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798574400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 19.4,
+    "weeks": 50
    }
   },
   {
@@ -2555,40 +2521,6 @@
    }
   },
   {
-   "coin": "WLFI",
-   "price": 0.0062,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.0061638,
-   "gp_high": 0.006449399999999999,
-   "stop": 0.005017033017355328,
-   "target": 0.0068506,
-   "rr": 0.5,
-   "rsi_1d": 21.1,
-   "rsi_4h": 39.5,
-   "atr_pct": 18.5,
-   "vol_ratio": 0.5,
-   "rs_btc_30d": -44.7,
-   "score": 2,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798574400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 15.0,
-    "weeks": 69
-   }
-  },
-  {
    "coin": "ICP",
    "price": 1.404,
    "trend": "TURUN",
@@ -2620,6 +2552,40 @@
     "trend": "TURUN",
     "rsi": 31.2,
     "weeks": 200
+   }
+  },
+  {
+   "coin": "WLFI",
+   "price": 0.0062,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0061638,
+   "gp_high": 0.006449399999999999,
+   "stop": 0.005017033017355328,
+   "target": 0.0068506,
+   "rr": 0.5,
+   "rsi_1d": 21.1,
+   "rsi_4h": 39.5,
+   "atr_pct": 18.5,
+   "vol_ratio": 0.5,
+   "rs_btc_30d": -44.7,
+   "score": 2,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798574400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 15.0,
+    "weeks": 69
    }
   },
   {
