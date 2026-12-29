@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798578424014,
+ "updated_ms": 1798582024532,
  "skipped": [
   "ANTB"
  ],
@@ -2521,40 +2521,6 @@
    }
   },
   {
-   "coin": "ICP",
-   "price": 1.404,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 1.37199,
-   "gp_high": 1.41987,
-   "stop": 1.2680353224017036,
-   "target": 1.48713,
-   "rr": 0.6,
-   "rsi_1d": 37.0,
-   "rsi_4h": 46.9,
-   "atr_pct": 7.4,
-   "vol_ratio": 0.95,
-   "rs_btc_30d": -8.0,
-   "score": 2,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798574400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 31.2,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "WLFI",
    "price": 0.0062,
    "trend": "TURUN",
@@ -2586,6 +2552,40 @@
     "trend": "TURUN",
     "rsi": 15.0,
     "weeks": 69
+   }
+  },
+  {
+   "coin": "ICP",
+   "price": 1.404,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 1.37199,
+   "gp_high": 1.41987,
+   "stop": 1.2680353224017036,
+   "target": 1.48713,
+   "rr": 0.6,
+   "rsi_1d": 37.0,
+   "rsi_4h": 46.9,
+   "atr_pct": 7.4,
+   "vol_ratio": 0.95,
+   "rs_btc_30d": -8.0,
+   "score": 2,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798574400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 31.2,
+    "weeks": 200
    }
   },
   {
