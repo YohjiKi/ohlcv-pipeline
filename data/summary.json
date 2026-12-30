@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798607223512,
+ "updated_ms": 1798610824009,
  "skipped": [
   "ANTB",
   "MINIMAXB",
@@ -1469,40 +1469,6 @@
    }
   },
   {
-   "coin": "SKY",
-   "price": 0.04298,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.0406512,
-   "gp_high": 0.04414560000000001,
-   "stop": 0.037111383486400716,
-   "target": 0.0490544,
-   "rr": 1.0,
-   "rsi_1d": 43.4,
-   "rsi_4h": 41.0,
-   "atr_pct": 8.2,
-   "vol_ratio": 0.97,
-   "rs_btc_30d": 10.7,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798603200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 38.7,
-    "weeks": 67
-   }
-  },
-  {
    "coin": "WLFI",
    "price": 0.0062,
    "trend": "TURUN",
@@ -1534,6 +1500,40 @@
     "trend": "TURUN",
     "rsi": 15.0,
     "weeks": 69
+   }
+  },
+  {
+   "coin": "SKY",
+   "price": 0.04298,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0406512,
+   "gp_high": 0.04414560000000001,
+   "stop": 0.037111383486400716,
+   "target": 0.0490544,
+   "rr": 1.0,
+   "rsi_1d": 43.4,
+   "rsi_4h": 41.0,
+   "atr_pct": 8.2,
+   "vol_ratio": 0.97,
+   "rs_btc_30d": 10.7,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798603200000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.7,
+    "weeks": 67
    }
   },
   {
@@ -2047,6 +2047,40 @@
    }
   },
   {
+   "coin": "GIGGLE",
+   "price": 17.54,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 3.0,
+   "gp_low": 15.61402,
+   "gp_high": 17.03026,
+   "stop": 14.229796831406231,
+   "target": 19.01974,
+   "rr": 0.4,
+   "rsi_1d": 43.6,
+   "rsi_4h": 35.3,
+   "atr_pct": 7.9,
+   "vol_ratio": 0.47,
+   "rs_btc_30d": 7.4,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798603200000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.3,
+    "weeks": 62
+   }
+  },
+  {
    "coin": "ETC",
    "price": 4.59,
    "trend": "TURUN",
@@ -2078,40 +2112,6 @@
     "trend": "TURUN",
     "rsi": 33.7,
     "weeks": 200
-   }
-  },
-  {
-   "coin": "MORPHO",
-   "price": 1.457,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 3.1,
-   "gp_low": 1.3063179999999999,
-   "gp_high": 1.4133339999999999,
-   "stop": 1.1946202241239774,
-   "target": 1.563666,
-   "rr": 0.4,
-   "rsi_1d": 45.9,
-   "rsi_4h": 38.0,
-   "atr_pct": 7.7,
-   "vol_ratio": 0.63,
-   "rs_btc_30d": 15.9,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798603200000,
-   "w1": {
-    "trend": "CAMPUR",
-    "rsi": 43.2,
-    "weeks": 65
    }
   },
   {
@@ -2996,6 +2996,40 @@
     "trend": "TURUN",
     "rsi": 32.9,
     "weeks": 67
+   }
+  },
+  {
+   "coin": "RE",
+   "price": 0.1391,
+   "trend": "NAIK",
+   "zone": "DI BAWAH",
+   "dist_pct": -49.1,
+   "gp_low": 0.27348020000000006,
+   "gp_high": 0.44892260000000006,
+   "stop": 0.2612828401929139,
+   "target": 0.6953774,
+   "rr": 0.0,
+   "rsi_1d": 30.6,
+   "rsi_4h": 50.4,
+   "atr_pct": 8.8,
+   "vol_ratio": 0.97,
+   "rs_btc_30d": -10.4,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798603200000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 21.1,
+    "weeks": 28
    }
   },
   {
