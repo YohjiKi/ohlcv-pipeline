@@ -1,7 +1,8 @@
 {
- "updated_ms": 1798592824443,
+ "updated_ms": 1798596423772,
  "skipped": [
-  "ANTB"
+  "ANTB",
+  "PREDICT"
  ],
  "coins": [
   {
@@ -1430,40 +1431,6 @@
     "trend": "TURUN",
     "rsi": 34.6,
     "weeks": 182
-   }
-  },
-  {
-   "coin": "BIGTIME",
-   "price": 0.00424,
-   "trend": "TURUN",
-   "zone": "DI BAWAH",
-   "dist_pct": -12.0,
-   "gp_low": 0.00481848,
-   "gp_high": 0.00571224,
-   "stop": 0.004065681986237068,
-   "target": 0.00696776,
-   "rr": 0.0,
-   "rsi_1d": 49.2,
-   "rsi_4h": 45.3,
-   "atr_pct": 17.8,
-   "vol_ratio": 1.03,
-   "rs_btc_30d": 7.5,
-   "score": 4,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798588800000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 37.0,
-    "weeks": 90
    }
   },
   {
