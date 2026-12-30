@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798625223821,
+ "updated_ms": 1798628824438,
  "skipped": [
   "ANTB",
   "MINIMAXB",
@@ -105,6 +105,40 @@
    "w1": {
     "trend": "TURUN",
     "rsi": 43.2,
+    "weeks": 200
+   }
+  },
+  {
+   "coin": "MAGIC",
+   "price": 0.077,
+   "trend": "NAIK",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0651784,
+   "gp_high": 0.0862792,
+   "stop": 0.0590031365001358,
+   "target": 0.11592079999999999,
+   "rr": 2.2,
+   "rsi_1d": 48.7,
+   "rsi_4h": 59.7,
+   "atr_pct": 8.0,
+   "vol_ratio": 0.6,
+   "rs_btc_30d": 32.5,
+   "score": 6,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": true
+   },
+   "layak": true,
+   "last_4h_close_ms": 1798617600000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 52.9,
     "weeks": 200
    }
   },
@@ -1364,40 +1398,6 @@
     "trend": "TURUN",
     "rsi": 36.6,
     "weeks": 197
-   }
-  },
-  {
-   "coin": "AEVO",
-   "price": 0.01464,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 3.0,
-   "gp_low": 0.0130287,
-   "gp_high": 0.0142131,
-   "stop": 0.011677386709609324,
-   "target": 0.0158769,
-   "rr": 0.4,
-   "rsi_1d": 48.5,
-   "rsi_4h": 45.6,
-   "atr_pct": 9.2,
-   "vol_ratio": 13.47,
-   "rs_btc_30d": 13.1,
-   "score": 4,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798617600000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 35.7,
-    "weeks": 146
    }
   },
   {
