@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798654023658,
+ "updated_ms": 1798657624441,
  "skipped": [
   "ANTB",
   "MINIMAXB",
@@ -1194,6 +1194,40 @@
     "trend": "TURUN",
     "rsi": 15.0,
     "weeks": 69
+   }
+  },
+  {
+   "coin": "ENJ",
+   "price": 0.01558,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 5.7,
+   "gp_low": 0.01426348,
+   "gp_high": 0.01473724,
+   "stop": 0.013410971110407705,
+   "target": 0.015402760000000001,
+   "rr": 0.0,
+   "rsi_1d": 36.5,
+   "rsi_4h": 59.3,
+   "atr_pct": 5.5,
+   "vol_ratio": 0.83,
+   "rs_btc_30d": 1.3,
+   "score": 4,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798646400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.7,
+    "weeks": 200
    }
   },
   {
@@ -2455,40 +2489,6 @@
    }
   },
   {
-   "coin": "DRAMB",
-   "price": 38.01,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 1.8,
-   "gp_low": 34.989580000000004,
-   "gp_high": 37.33654,
-   "stop": 33.16151519489175,
-   "target": 40.63346,
-   "rr": 0.5,
-   "rsi_1d": 43.5,
-   "rsi_4h": 32.4,
-   "atr_pct": 4.8,
-   "vol_ratio": 1.03,
-   "rs_btc_30d": 20.7,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798646400000,
-   "w1": {
-    "trend": "DATA PENDEK",
-    "rsi": 39.6,
-    "weeks": 25
-   }
-  },
-  {
    "coin": "HYPER",
    "price": 0.0341,
    "trend": "TURUN",
@@ -2520,6 +2520,40 @@
     "trend": "TURUN",
     "rsi": 28.5,
     "weeks": 88
+   }
+  },
+  {
+   "coin": "DRAMB",
+   "price": 38.01,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 1.8,
+   "gp_low": 34.989580000000004,
+   "gp_high": 37.33654,
+   "stop": 33.16151519489175,
+   "target": 40.63346,
+   "rr": 0.5,
+   "rsi_1d": 43.5,
+   "rsi_4h": 32.4,
+   "atr_pct": 4.8,
+   "vol_ratio": 1.03,
+   "rs_btc_30d": 20.7,
+   "score": 3,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798646400000,
+   "w1": {
+    "trend": "DATA PENDEK",
+    "rsi": 39.6,
+    "weeks": 25
    }
   },
   {
