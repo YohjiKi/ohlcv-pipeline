@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798704423524,
+ "updated_ms": 1798708023609,
  "skipped": [
   "ANTB"
  ],
@@ -613,6 +613,40 @@
    "w1": {
     "trend": "TURUN",
     "rsi": 33.4,
+    "weeks": 200
+   }
+  },
+  {
+   "coin": "SAND",
+   "price": 0.02906,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 4.6,
+   "gp_low": 0.026323239999999998,
+   "gp_high": 0.02777812,
+   "stop": 0.02453811529028502,
+   "target": 0.02982188,
+   "rr": 0.2,
+   "rsi_1d": 49.7,
+   "rsi_4h": 60.6,
+   "atr_pct": 6.1,
+   "vol_ratio": 1.75,
+   "rs_btc_30d": 1.6,
+   "score": 5,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": true,
+    "macd_4h_naik": true,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798704000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.3,
     "weeks": 200
    }
   },
