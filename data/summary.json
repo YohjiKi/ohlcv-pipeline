@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798736823791,
+ "updated_ms": 1798740424361,
  "skipped": [
   "ANTB"
  ],
@@ -685,40 +685,6 @@
    }
   },
   {
-   "coin": "MAGIC",
-   "price": 0.082,
-   "trend": "NAIK",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.0651784,
-   "gp_high": 0.0862792,
-   "stop": 0.05801565532155467,
-   "target": 0.11592079999999999,
-   "rr": 1.4,
-   "rsi_1d": 60.0,
-   "rsi_4h": 60.5,
-   "atr_pct": 8.7,
-   "vol_ratio": 4.23,
-   "rs_btc_30d": 42.3,
-   "score": 4,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": false,
-    "4h>ema20": true,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798732800000,
-   "w1": {
-    "trend": "CAMPUR",
-    "rsi": 52.9,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "RAY",
    "price": 1.2748,
    "trend": "NAIK",
@@ -784,6 +750,40 @@
     "trend": "TURUN",
     "rsi": 43.9,
     "weeks": 59
+   }
+  },
+  {
+   "coin": "MAGIC",
+   "price": 0.082,
+   "trend": "NAIK",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0651784,
+   "gp_high": 0.0862792,
+   "stop": 0.05801565532155467,
+   "target": 0.11592079999999999,
+   "rr": 1.4,
+   "rsi_1d": 60.0,
+   "rsi_4h": 60.5,
+   "atr_pct": 8.7,
+   "vol_ratio": 4.23,
+   "rs_btc_30d": 42.3,
+   "score": 4,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": false,
+    "4h>ema20": true,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798732800000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 52.9,
+    "weeks": 200
    }
   },
   {
@@ -4524,6 +4524,40 @@
     "trend": "DATA PENDEK",
     "rsi": 53.8,
     "weeks": 23
+   }
+  },
+  {
+   "coin": "TNSR",
+   "price": 0.0121,
+   "trend": "TURUN",
+   "zone": "DI ATAS",
+   "dist_pct": 0.1,
+   "gp_low": 0.011914000000000001,
+   "gp_high": 0.012082,
+   "stop": 0.010674895657755928,
+   "target": 0.012317999999999999,
+   "rr": 0.2,
+   "rsi_1d": 31.6,
+   "rsi_4h": 44.0,
+   "atr_pct": 10.2,
+   "vol_ratio": 0.11,
+   "rs_btc_30d": -18.4,
+   "score": 1,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798732800000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 28.6,
+    "weeks": 142
    }
   },
   {
