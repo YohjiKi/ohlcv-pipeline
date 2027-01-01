@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798826824513,
+ "updated_ms": 1798830423646,
  "skipped": [
   "ANTB"
  ],
@@ -651,40 +651,6 @@
    }
   },
   {
-   "coin": "LDO",
-   "price": 0.227,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 19.2,
-   "gp_low": 0.178952,
-   "gp_high": 0.190376,
-   "stop": 0.1643438714649811,
-   "target": 0.206424,
-   "rr": 0.0,
-   "rsi_1d": 48.3,
-   "rsi_4h": 57.8,
-   "atr_pct": 6.4,
-   "vol_ratio": 1.22,
-   "rs_btc_30d": 7.3,
-   "score": 5,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": true,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798819200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 38.4,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "SUI",
    "price": 0.5618,
    "trend": "TURUN",
@@ -886,40 +852,6 @@
     "trend": "CAMPUR",
     "rsi": 53.4,
     "weeks": 50
-   }
-  },
-  {
-   "coin": "AVNT",
-   "price": 0.0428,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.0415396,
-   "gp_high": 0.0434548,
-   "stop": 0.03678645745220824,
-   "target": 0.046145200000000004,
-   "rr": 0.6,
-   "rsi_1d": 33.6,
-   "rsi_4h": 36.4,
-   "atr_pct": 11.1,
-   "vol_ratio": 9.75,
-   "rs_btc_30d": -13.4,
-   "score": 4,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": true,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798819200000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 26.8,
-    "weeks": 67
    }
   },
   {
