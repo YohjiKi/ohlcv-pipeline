@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798862823714,
+ "updated_ms": 1798866424374,
  "skipped": [
   "ANTB"
  ],
@@ -651,40 +651,6 @@
    }
   },
   {
-   "coin": "FRAX",
-   "price": 0.2525,
-   "trend": "NAIK",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.24416799999999994,
-   "gp_high": 0.32178399999999996,
-   "stop": 0.1758752726292908,
-   "target": 0.430816,
-   "rr": 2.3,
-   "rsi_1d": 46.9,
-   "rsi_4h": 38.4,
-   "atr_pct": 27.0,
-   "vol_ratio": 0.31,
-   "rs_btc_30d": 55.6,
-   "score": 4,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": true
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798862400000,
-   "w1": {
-    "trend": "CAMPUR",
-    "rsi": 53.4,
-    "weeks": 50
-   }
-  },
-  {
    "coin": "SEI",
    "price": 0.02847,
    "trend": "TURUN",
@@ -716,6 +682,40 @@
     "trend": "TURUN",
     "rsi": 35.6,
     "weeks": 176
+   }
+  },
+  {
+   "coin": "FRAX",
+   "price": 0.2525,
+   "trend": "NAIK",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.24416799999999994,
+   "gp_high": 0.32178399999999996,
+   "stop": 0.1758752726292908,
+   "target": 0.430816,
+   "rr": 2.3,
+   "rsi_1d": 46.9,
+   "rsi_4h": 38.4,
+   "atr_pct": 27.0,
+   "vol_ratio": 0.31,
+   "rs_btc_30d": 55.6,
+   "score": 4,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": true
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798862400000,
+   "w1": {
+    "trend": "CAMPUR",
+    "rsi": 53.4,
+    "weeks": 50
    }
   },
   {
@@ -1059,40 +1059,6 @@
    }
   },
   {
-   "coin": "XLM",
-   "price": 0.1036,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.1023192,
-   "gp_high": 0.1078296,
-   "stop": 0.09611180792134545,
-   "target": 0.11557039999999999,
-   "rr": 1.6,
-   "rsi_1d": 33.6,
-   "rsi_4h": 32.5,
-   "atr_pct": 6.0,
-   "vol_ratio": 0.63,
-   "rs_btc_30d": 6.1,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798862400000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 35.7,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "CRCLB",
    "price": 42.44,
    "trend": "TURUN",
@@ -1124,6 +1090,40 @@
     "trend": "DATA PENDEK",
     "rsi": 34.0,
     "weeks": 29
+   }
+  },
+  {
+   "coin": "XLM",
+   "price": 0.1036,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.1023192,
+   "gp_high": 0.1078296,
+   "stop": 0.09611180792134545,
+   "target": 0.11557039999999999,
+   "rr": 1.6,
+   "rsi_1d": 33.6,
+   "rsi_4h": 32.5,
+   "atr_pct": 6.0,
+   "vol_ratio": 0.63,
+   "rs_btc_30d": 6.1,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798862400000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 35.7,
+    "weeks": 200
    }
   },
   {
