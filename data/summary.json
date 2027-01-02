@@ -1,5 +1,5 @@
 {
- "updated_ms": 1798852023728,
+ "updated_ms": 1798855624092,
  "skipped": [
   "ANTB"
  ],
@@ -549,40 +549,6 @@
    }
   },
   {
-   "coin": "CETUS",
-   "price": 0.01439,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.013710779999999999,
-   "gp_high": 0.01535214,
-   "stop": 0.011787986114002783,
-   "target": 0.01765786,
-   "rr": 1.3,
-   "rsi_1d": 54.5,
-   "rsi_4h": 49.5,
-   "atr_pct": 13.4,
-   "vol_ratio": 1.68,
-   "rs_btc_30d": 17.6,
-   "score": 4,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798848000000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 37.0,
-    "weeks": 112
-   }
-  },
-  {
    "coin": "CVC",
    "price": 0.0098,
    "trend": "TURUN",
@@ -617,21 +583,21 @@
    }
   },
   {
-   "coin": "LAYER",
-   "price": 0.034,
+   "coin": "CETUS",
+   "price": 0.01439,
    "trend": "TURUN",
    "zone": "IN ZONE",
    "dist_pct": 0.0,
-   "gp_low": 0.032201400000000005,
-   "gp_high": 0.035578200000000004,
-   "stop": 0.029150480208095072,
-   "target": 0.0403218,
+   "gp_low": 0.013710779999999999,
+   "gp_high": 0.01535214,
+   "stop": 0.011787986114002783,
+   "target": 0.01765786,
    "rr": 1.3,
-   "rsi_1d": 43.0,
-   "rsi_4h": 47.5,
-   "atr_pct": 9.0,
-   "vol_ratio": 5.0,
-   "rs_btc_30d": 2.3,
+   "rsi_1d": 54.5,
+   "rsi_4h": 49.5,
+   "atr_pct": 13.4,
+   "vol_ratio": 1.68,
+   "rs_btc_30d": 17.6,
    "score": 4,
    "checks": {
     "zona": true,
@@ -646,8 +612,8 @@
    "last_4h_close_ms": 1798848000000,
    "w1": {
     "trend": "TURUN",
-    "rsi": 32.4,
-    "weeks": 98
+    "rsi": 37.0,
+    "weeks": 112
    }
   },
   {
@@ -682,6 +648,40 @@
     "trend": "TURUN",
     "rsi": 34.8,
     "weeks": 106
+   }
+  },
+  {
+   "coin": "LAYER",
+   "price": 0.034,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.032201400000000005,
+   "gp_high": 0.035578200000000004,
+   "stop": 0.029150480208095072,
+   "target": 0.0403218,
+   "rr": 1.3,
+   "rsi_1d": 43.0,
+   "rsi_4h": 47.5,
+   "atr_pct": 9.0,
+   "vol_ratio": 5.0,
+   "rs_btc_30d": 2.3,
+   "score": 4,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798848000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 32.4,
+    "weeks": 98
    }
   },
   {
@@ -1365,40 +1365,6 @@
    }
   },
   {
-   "coin": "SKY",
-   "price": 0.04288,
-   "trend": "TURUN",
-   "zone": "IN ZONE",
-   "dist_pct": 0.0,
-   "gp_low": 0.0406512,
-   "gp_high": 0.04414560000000001,
-   "stop": 0.037286084518812816,
-   "target": 0.0490544,
-   "rr": 1.1,
-   "rsi_1d": 45.1,
-   "rsi_4h": 44.3,
-   "atr_pct": 7.8,
-   "vol_ratio": 0.59,
-   "rs_btc_30d": 4.3,
-   "score": 3,
-   "checks": {
-    "zona": true,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": false,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798848000000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 38.7,
-    "weeks": 67
-   }
-  },
-  {
    "coin": "SHIB",
    "price": 2.94e-06,
    "trend": "TURUN",
@@ -1430,6 +1396,40 @@
     "trend": "TURUN",
     "rsi": 31.8,
     "weeks": 200
+   }
+  },
+  {
+   "coin": "SKY",
+   "price": 0.04288,
+   "trend": "TURUN",
+   "zone": "IN ZONE",
+   "dist_pct": 0.0,
+   "gp_low": 0.0406512,
+   "gp_high": 0.04414560000000001,
+   "stop": 0.037286084518812816,
+   "target": 0.0490544,
+   "rr": 1.1,
+   "rsi_1d": 45.1,
+   "rsi_4h": 44.3,
+   "atr_pct": 7.8,
+   "vol_ratio": 0.59,
+   "rs_btc_30d": 4.3,
+   "score": 3,
+   "checks": {
+    "zona": true,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": false,
+    "kuat_vs_btc": true,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798848000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 38.7,
+    "weeks": 67
    }
   },
   {
@@ -1566,40 +1566,6 @@
     "trend": "TURUN",
     "rsi": 39.9,
     "weeks": 179
-   }
-  },
-  {
-   "coin": "KMNO",
-   "price": 0.0183,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 3.6,
-   "gp_low": 0.0165066,
-   "gp_high": 0.017665800000000002,
-   "stop": 0.014816669299580818,
-   "target": 0.0192942,
-   "rr": 0.3,
-   "rsi_1d": 47.9,
-   "rsi_4h": 46.4,
-   "atr_pct": 9.2,
-   "vol_ratio": 1.84,
-   "rs_btc_30d": 2.1,
-   "score": 3,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798848000000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 37.9,
-    "weeks": 86
    }
   },
   {
@@ -2521,40 +2487,6 @@
    }
   },
   {
-   "coin": "RVN",
-   "price": 0.000455,
-   "trend": "TURUN",
-   "zone": "DI BAWAH",
-   "dist_pct": -1.7,
-   "gp_low": 0.000462692,
-   "gp_high": 0.000475796,
-   "stop": 0.0004044678687593399,
-   "target": 0.000494204,
-   "rr": 0.0,
-   "rsi_1d": 26.9,
-   "rsi_4h": 37.1,
-   "atr_pct": 12.8,
-   "vol_ratio": 1.31,
-   "rs_btc_30d": -23.2,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": true,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": false,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798848000000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 18.5,
-    "weeks": 200
-   }
-  },
-  {
    "coin": "HBAR",
    "price": 0.04214,
    "trend": "TURUN",
@@ -2688,6 +2620,40 @@
     "trend": "TURUN",
     "rsi": 35.8,
     "weeks": 200
+   }
+  },
+  {
+   "coin": "AVNT",
+   "price": 0.0403,
+   "trend": "TURUN",
+   "zone": "DI BAWAH",
+   "dist_pct": -3.0,
+   "gp_low": 0.0415396,
+   "gp_high": 0.0434548,
+   "stop": 0.036825967634193366,
+   "target": 0.046145200000000004,
+   "rr": 0.0,
+   "rsi_1d": 31.7,
+   "rsi_4h": 30.5,
+   "atr_pct": 11.7,
+   "vol_ratio": 1.21,
+   "rs_btc_30d": -13.0,
+   "score": 2,
+   "checks": {
+    "zona": false,
+    "rsi_1d<55": true,
+    "4h>ema20": false,
+    "macd_4h_naik": false,
+    "volume>1x": true,
+    "kuat_vs_btc": false,
+    "rr>=2": false
+   },
+   "layak": false,
+   "last_4h_close_ms": 1798848000000,
+   "w1": {
+    "trend": "TURUN",
+    "rsi": 26.8,
+    "weeks": 67
    }
   },
   {
@@ -3197,40 +3163,6 @@
    "w1": {
     "trend": "TURUN",
     "rsi": 37.5,
-    "weeks": 200
-   }
-  },
-  {
-   "coin": "ZEN",
-   "price": 3.592,
-   "trend": "TURUN",
-   "zone": "DI ATAS",
-   "dist_pct": 8.6,
-   "gp_low": 3.099788,
-   "gp_high": 3.3084439999999997,
-   "stop": 2.841909525117802,
-   "target": 3.601556,
-   "rr": 0.0,
-   "rsi_1d": 56.1,
-   "rsi_4h": 48.7,
-   "atr_pct": 7.2,
-   "vol_ratio": 1.1,
-   "rs_btc_30d": 15.8,
-   "score": 2,
-   "checks": {
-    "zona": false,
-    "rsi_1d<55": false,
-    "4h>ema20": false,
-    "macd_4h_naik": false,
-    "volume>1x": true,
-    "kuat_vs_btc": true,
-    "rr>=2": false
-   },
-   "layak": false,
-   "last_4h_close_ms": 1798848000000,
-   "w1": {
-    "trend": "TURUN",
-    "rsi": 36.4,
     "weeks": 200
    }
   },
